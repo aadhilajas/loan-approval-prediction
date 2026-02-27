@@ -1,0 +1,2501 @@
+age,income,credit_score,loan_amount,loan_term,employment_status,education,marital_status,loan_approved
+37,67528,681,274296,60,self-employed,graduate,married,0
+25,73226,677,234450,180,employed,not graduate,single,0
+36,53854,666,263907,84,unemployed,not graduate,single,1
+28,47254,608,122240,60,self-employed,not graduate,married,0
+35,31680,769,21455,36,employed,graduate,married,1
+22,43475,652,182047,36,unemployed,graduate,married,0
+26,27982,786,41856,180,self-employed,not graduate,single,0
+52,35504,680,45909,36,self-employed,not graduate,single,0
+46,56639,728,46163,12,employed,graduate,single,1
+51,51077,721,100905,12,employed,graduate,married,0
+51,250000,618,491928,360,employed,graduate,married,0
+44,27642,707,51482,84,unemployed,graduate,married,0
+33,50891,824,161292,60,self-employed,graduate,married,1
+27,26585,698,103201,240,self-employed,graduate,single,0
+49,44627,747,210637,60,employed,graduate,married,1
+38,45544,731,42047,120,employed,not graduate,married,1
+62,82655,703,97261,120,employed,graduate,married,1
+34,43267,693,136476,60,employed,graduate,married,0
+57,49234,721,46359,120,self-employed,graduate,single,1
+36,43688,737,94734,360,self-employed,graduate,married,1
+51,26889,578,89015,36,self-employed,graduate,single,0
+54,39102,698,156894,12,employed,graduate,single,0
+27,44758,666,66205,180,unemployed,graduate,single,0
+33,56213,650,197079,60,unemployed,graduate,single,0
+27,71644,777,244049,84,self-employed,not graduate,single,0
+25,48180,625,210463,36,employed,graduate,single,0
+44,47758,575,91306,180,employed,not graduate,married,0
+36,22916,739,88808,120,employed,not graduate,married,0
+38,70959,573,275604,360,employed,not graduate,single,0
+43,38255,535,60304,60,self-employed,graduate,married,0
+22,78712,748,259372,360,self-employed,graduate,married,1
+50,104633,691,370215,84,unemployed,graduate,single,0
+34,49317,715,85561,84,employed,not graduate,married,0
+43,32478,646,82270,120,employed,graduate,married,1
+44,53725,576,132217,60,employed,not graduate,single,0
+51,64495,591,256741,84,employed,graduate,married,0
+36,46269,659,23278,36,employed,not graduate,single,0
+22,40863,584,112562,60,employed,graduate,married,0
+38,71809,703,95472,120,employed,graduate,single,1
+40,69479,645,236978,12,self-employed,graduate,single,0
+27,45563,693,162279,120,employed,graduate,married,1
+39,23693,691,65275,60,self-employed,graduate,married,0
+34,68063,709,200046,36,self-employed,graduate,married,0
+24,36913,717,70790,120,employed,graduate,married,0
+44,60305,654,115179,36,self-employed,graduate,married,0
+32,58429,693,225128,360,self-employed,graduate,single,0
+33,21068,697,23022,360,employed,not graduate,married,1
+33,56417,497,224075,60,employed,graduate,single,0
+50,70071,728,241573,60,self-employed,graduate,married,1
+37,74501,691,333774,24,employed,graduate,single,0
+38,57450,722,95978,120,employed,graduate,married,0
+33,20159,583,55997,36,employed,graduate,married,0
+42,102594,656,69297,240,self-employed,graduate,single,1
+51,66536,598,306483,360,self-employed,not graduate,married,0
+44,29683,735,105055,24,self-employed,graduate,single,1
+44,36538,574,120682,120,self-employed,not graduate,married,0
+44,60816,610,230924,60,employed,graduate,married,0
+24,76106,720,135429,84,employed,graduate,married,1
+29,42447,632,136567,36,employed,graduate,single,0
+35,81859,610,335961,120,employed,graduate,married,1
+30,22106,748,20035,36,self-employed,graduate,married,1
+27,32169,751,154883,180,employed,not graduate,married,0
+22,19299,734,87105,60,employed,not graduate,married,0
+24,34589,743,167188,84,self-employed,graduate,married,1
+35,115155,662,476461,240,self-employed,graduate,single,0
+37,151584,664,276549,120,employed,graduate,married,0
+30,60918,631,189881,84,employed,graduate,single,1
+38,39371,692,40974,60,employed,graduate,married,1
+33,48493,640,188819,60,employed,not graduate,married,0
+48,68642,647,81778,60,employed,not graduate,married,0
+36,24797,724,109124,240,employed,graduate,married,1
+44,40690,768,64392,36,employed,graduate,married,1
+40,111017,709,135646,60,unemployed,not graduate,married,1
+23,32117,814,26306,120,employed,not graduate,married,1
+37,37252,627,137874,60,employed,graduate,single,0
+25,54534,542,72961,180,employed,graduate,married,0
+36,62415,733,86725,36,employed,not graduate,married,1
+30,39636,622,50085,12,self-employed,not graduate,married,0
+41,56301,659,105625,84,employed,graduate,married,0
+24,73421,547,347681,84,self-employed,not graduate,single,0
+38,144455,612,388554,240,self-employed,graduate,married,0
+43,50862,567,85140,60,employed,not graduate,single,0
+47,53069,647,67225,24,self-employed,graduate,married,0
+30,116276,650,68028,60,employed,graduate,married,0
+38,41168,686,88201,60,employed,graduate,single,1
+39,27940,772,27808,84,employed,graduate,married,0
+53,61397,730,38161,36,self-employed,graduate,single,1
+23,92789,558,89393,84,employed,graduate,married,0
+28,64894,725,125462,240,employed,graduate,single,0
+65,51611,688,200193,60,employed,graduate,married,0
+35,26260,672,21045,120,employed,not graduate,married,1
+22,52618,678,187006,36,self-employed,not graduate,single,1
+32,100365,695,330445,180,employed,not graduate,married,0
+22,29229,628,130623,36,employed,graduate,married,1
+40,47936,666,63656,84,employed,graduate,single,1
+46,44634,768,181848,60,self-employed,not graduate,single,1
+28,38221,627,167862,24,employed,graduate,single,1
+33,61326,602,300140,60,employed,graduate,single,0
+47,67619,675,279839,36,employed,not graduate,single,1
+22,67266,595,71097,180,unemployed,not graduate,single,0
+24,33242,550,158301,36,unemployed,graduate,single,0
+35,23789,654,99139,360,self-employed,not graduate,married,1
+30,61771,788,89905,60,employed,graduate,married,1
+35,42067,677,52305,36,unemployed,not graduate,single,0
+25,135829,693,600000,60,self-employed,graduate,single,0
+40,139003,520,166893,36,self-employed,graduate,married,0
+36,146582,712,585883,180,employed,graduate,married,0
+43,33858,687,78674,24,employed,graduate,married,1
+40,72018,630,270580,180,employed,not graduate,married,0
+40,83740,693,76482,12,unemployed,graduate,single,0
+23,79156,692,297845,36,employed,not graduate,married,0
+42,45378,600,127221,24,employed,not graduate,single,1
+34,102701,704,467464,120,employed,graduate,single,1
+36,54189,769,73035,84,employed,not graduate,single,1
+48,57760,662,57303,240,employed,graduate,married,1
+30,25111,614,34728,60,unemployed,graduate,single,0
+51,74785,666,63835,12,self-employed,graduate,single,0
+52,47562,744,233561,120,self-employed,not graduate,single,1
+45,68349,588,71961,84,employed,not graduate,married,0
+28,60934,723,85540,180,self-employed,not graduate,married,0
+22,59306,629,245739,60,employed,not graduate,single,0
+48,52952,698,85273,120,self-employed,not graduate,married,0
+39,80281,637,120447,36,employed,graduate,married,0
+30,49047,637,172910,360,employed,not graduate,single,0
+49,26170,794,60045,36,employed,graduate,single,1
+29,72004,574,306712,180,employed,graduate,married,0
+33,36152,716,121912,36,employed,graduate,married,0
+43,27941,809,50209,120,employed,graduate,married,1
+26,32496,731,103683,180,employed,graduate,single,1
+36,62421,580,274594,180,employed,graduate,single,0
+48,51623,583,110482,60,employed,graduate,married,0
+40,18651,623,71137,60,unemployed,graduate,married,0
+50,44719,691,106039,180,employed,not graduate,married,0
+49,97208,696,286163,84,employed,graduate,married,1
+38,43232,584,164352,84,employed,graduate,single,0
+22,49874,614,38521,36,employed,graduate,married,0
+26,91262,619,232469,60,unemployed,graduate,married,0
+45,80639,666,74870,60,employed,graduate,married,1
+22,90298,828,339748,120,self-employed,not graduate,married,1
+34,15000,610,48526,36,employed,graduate,single,0
+41,128896,606,254077,60,employed,not graduate,single,0
+52,74473,595,62800,180,employed,not graduate,single,0
+32,185486,727,600000,84,unemployed,graduate,married,0
+31,36637,676,70252,180,employed,not graduate,single,0
+37,22432,612,39013,36,employed,graduate,married,1
+41,54372,652,51899,60,employed,not graduate,single,0
+36,47207,620,146251,84,employed,not graduate,single,0
+48,75119,702,127359,60,employed,not graduate,married,0
+30,92731,850,398079,120,employed,not graduate,single,1
+39,51862,721,185274,24,employed,not graduate,married,1
+42,48033,673,24862,84,self-employed,not graduate,single,0
+33,70358,630,214277,24,unemployed,graduate,married,0
+46,47659,579,73550,84,employed,not graduate,married,1
+39,45707,735,26014,180,employed,not graduate,married,0
+45,90995,730,299114,12,employed,graduate,married,1
+39,101710,645,144643,60,self-employed,not graduate,married,1
+41,93151,771,423684,60,employed,graduate,married,0
+31,49805,681,153410,120,self-employed,graduate,single,1
+31,18584,738,26785,24,self-employed,graduate,married,1
+50,50306,702,246804,60,self-employed,graduate,married,0
+44,37086,666,109736,120,employed,not graduate,single,0
+27,50773,608,63193,84,unemployed,graduate,single,0
+39,38733,669,109521,120,employed,graduate,married,0
+22,53617,743,258276,60,employed,graduate,married,0
+32,32220,641,77616,240,employed,graduate,single,0
+47,28556,712,68935,24,employed,not graduate,single,0
+36,99842,598,257100,24,self-employed,not graduate,married,0
+39,33361,738,58730,84,self-employed,graduate,single,1
+22,54185,703,66540,60,employed,graduate,married,0
+34,87313,589,271122,84,unemployed,graduate,married,0
+41,85575,663,387132,36,employed,graduate,single,0
+42,80613,749,307198,36,employed,graduate,single,1
+47,63034,585,58800,120,employed,graduate,single,1
+35,77808,599,179255,36,unemployed,graduate,married,1
+36,107639,674,56384,120,employed,graduate,married,1
+24,67004,839,126351,84,employed,graduate,married,0
+35,21620,629,75933,24,employed,graduate,married,1
+25,41594,717,75121,120,unemployed,not graduate,married,0
+22,76740,699,328640,180,unemployed,not graduate,married,1
+27,39594,635,104853,180,self-employed,graduate,married,0
+53,121789,692,427632,12,unemployed,not graduate,single,0
+35,52491,646,235022,84,unemployed,not graduate,married,0
+40,56535,653,201979,240,employed,graduate,married,1
+32,95070,555,431424,84,employed,graduate,single,0
+22,49442,678,204506,36,self-employed,graduate,married,1
+47,59168,747,180568,36,self-employed,not graduate,single,1
+22,84928,684,156059,120,employed,graduate,married,0
+32,25948,761,47786,120,employed,not graduate,married,1
+37,46974,723,208517,240,self-employed,graduate,single,0
+40,82008,675,60889,240,employed,graduate,single,1
+30,55982,632,265156,60,unemployed,not graduate,single,0
+22,112833,643,222480,84,employed,graduate,single,0
+29,24637,569,94234,24,employed,not graduate,married,0
+30,23271,659,46196,24,self-employed,not graduate,single,0
+30,79605,690,381296,24,employed,not graduate,single,0
+47,83525,808,55471,240,employed,graduate,single,1
+25,49186,719,102795,36,employed,not graduate,married,0
+41,66184,615,291446,60,unemployed,graduate,married,0
+39,78637,572,136297,60,employed,graduate,single,0
+47,36064,664,62761,60,employed,not graduate,married,0
+36,38046,740,172895,84,self-employed,not graduate,married,1
+45,59567,663,252422,12,unemployed,graduate,married,0
+36,85139,720,83093,60,employed,graduate,married,1
+42,30243,666,94080,60,employed,not graduate,married,0
+22,49071,733,73865,180,employed,not graduate,married,0
+22,47948,560,70393,120,employed,graduate,married,1
+41,66768,800,218285,180,employed,not graduate,married,1
+42,53941,596,57037,60,self-employed,graduate,single,0
+42,41235,739,107788,24,employed,graduate,married,1
+32,101142,659,167005,60,employed,graduate,married,0
+52,41372,671,179664,360,self-employed,not graduate,married,1
+33,46814,661,140218,36,employed,graduate,married,0
+42,24446,699,35886,36,employed,graduate,single,0
+43,37918,714,177042,240,self-employed,graduate,single,0
+55,70125,759,294737,240,self-employed,not graduate,married,1
+34,63595,785,107718,24,self-employed,graduate,married,0
+31,73112,704,352745,120,employed,graduate,married,1
+23,71359,808,121654,60,employed,not graduate,married,1
+53,153869,686,279563,60,unemployed,graduate,married,1
+42,37274,760,83375,60,employed,graduate,married,1
+42,24107,712,29931,360,employed,graduate,married,1
+65,32039,638,115070,36,employed,not graduate,single,1
+41,38107,693,114626,120,self-employed,graduate,married,1
+24,33284,717,150612,12,unemployed,graduate,married,0
+36,56773,677,89924,84,employed,graduate,married,0
+28,101349,710,128311,120,unemployed,not graduate,married,0
+34,116988,744,247289,120,employed,not graduate,married,0
+33,69713,678,80692,240,employed,graduate,married,1
+32,158045,459,600000,120,self-employed,graduate,married,1
+24,45334,805,169028,120,employed,not graduate,married,1
+53,23950,657,97784,36,employed,graduate,single,0
+40,91728,618,354638,360,employed,graduate,single,0
+35,21605,595,34409,60,unemployed,graduate,married,0
+45,37141,654,42079,60,employed,graduate,married,0
+42,70266,637,170918,84,unemployed,graduate,single,0
+40,51472,624,217756,60,self-employed,graduate,single,0
+44,49243,628,97861,84,employed,graduate,married,1
+39,30019,719,16301,60,self-employed,graduate,married,0
+44,53884,832,186992,36,employed,not graduate,married,1
+45,89485,741,125304,240,employed,graduate,single,1
+39,54719,764,161024,240,self-employed,graduate,married,0
+35,35770,651,20280,60,self-employed,not graduate,married,1
+53,29034,687,80999,360,employed,graduate,married,0
+33,36141,711,82084,60,employed,not graduate,married,0
+41,65918,630,294116,60,self-employed,graduate,married,0
+42,64331,648,241123,240,unemployed,not graduate,single,0
+31,36306,744,24039,84,self-employed,graduate,married,0
+29,17936,761,72691,120,employed,graduate,married,1
+34,66836,685,271389,60,employed,graduate,married,1
+33,34583,590,120533,60,employed,graduate,single,0
+23,76460,657,357973,24,self-employed,graduate,married,0
+31,37121,571,152739,360,unemployed,not graduate,married,0
+40,33059,685,49094,36,employed,not graduate,married,1
+50,58488,699,129665,60,employed,graduate,single,1
+43,176107,659,365361,24,employed,not graduate,single,0
+22,78787,698,218404,84,self-employed,not graduate,single,0
+44,57994,711,277890,60,self-employed,not graduate,single,0
+32,64823,699,211983,120,employed,not graduate,married,1
+42,22571,589,43070,84,employed,not graduate,married,0
+37,30909,661,146410,24,employed,graduate,married,0
+36,15437,710,56363,12,employed,not graduate,single,1
+36,128661,798,218384,36,self-employed,not graduate,single,1
+37,116272,659,532445,120,employed,graduate,married,1
+51,65933,721,135093,180,employed,graduate,single,1
+37,57962,745,163623,60,unemployed,graduate,married,1
+48,24939,665,66250,84,employed,not graduate,married,1
+47,48550,766,226065,36,employed,graduate,married,0
+44,132746,770,225068,180,employed,not graduate,single,1
+22,57855,783,115703,360,employed,not graduate,single,0
+49,40850,714,141778,120,employed,not graduate,married,0
+33,22493,850,100988,24,employed,graduate,single,1
+45,108028,633,109862,60,employed,not graduate,single,0
+28,52310,839,75560,360,employed,not graduate,single,1
+26,22508,737,107276,36,employed,graduate,single,0
+57,34127,780,136434,120,self-employed,not graduate,married,0
+28,28601,655,58841,240,employed,graduate,single,0
+49,50722,743,106990,120,employed,graduate,single,0
+39,60094,787,157019,84,employed,graduate,single,0
+33,42124,598,148786,84,unemployed,graduate,married,0
+37,79899,667,241669,240,unemployed,graduate,single,0
+24,56353,519,224991,60,employed,graduate,single,0
+37,92148,666,68535,240,employed,graduate,married,1
+27,45315,618,189674,60,employed,graduate,single,1
+34,248367,663,189064,120,employed,graduate,married,0
+47,40853,850,182383,240,employed,graduate,married,1
+40,34486,808,23955,84,employed,not graduate,married,1
+23,32430,572,34870,60,employed,not graduate,single,0
+46,48753,721,63906,24,employed,graduate,single,1
+37,22930,739,34480,180,employed,not graduate,married,0
+32,62773,654,144875,84,employed,graduate,single,0
+45,20896,693,72084,36,self-employed,not graduate,married,1
+36,58737,700,265298,180,employed,graduate,married,0
+26,27566,579,78846,240,unemployed,not graduate,single,0
+56,44772,602,129668,180,employed,not graduate,single,0
+37,73296,692,141965,84,self-employed,not graduate,single,0
+37,171445,687,600000,360,unemployed,graduate,single,0
+33,31602,626,31513,180,unemployed,graduate,single,0
+49,50253,620,93217,24,self-employed,graduate,married,0
+32,37726,673,35327,360,self-employed,not graduate,married,0
+22,35068,746,51333,84,self-employed,not graduate,married,1
+31,37892,674,118969,240,self-employed,not graduate,single,1
+51,81800,801,87266,120,employed,graduate,single,1
+46,42445,627,40440,84,employed,graduate,single,0
+35,166817,694,600000,60,employed,graduate,married,0
+51,66701,653,68858,12,unemployed,graduate,married,0
+45,32695,724,105808,36,employed,graduate,single,1
+35,45100,621,93990,120,employed,graduate,single,0
+36,36281,824,164485,180,self-employed,not graduate,married,0
+41,80824,553,297753,12,employed,graduate,married,1
+29,23875,808,18322,36,employed,graduate,married,1
+38,27709,686,125510,120,employed,graduate,married,1
+41,40304,721,95220,36,employed,not graduate,married,0
+22,76227,780,140411,24,employed,not graduate,married,1
+36,100361,744,354025,24,employed,graduate,single,0
+34,108041,625,403088,84,employed,graduate,married,0
+48,70608,725,131657,84,employed,graduate,married,0
+22,51976,820,108237,180,employed,graduate,married,1
+34,80604,613,97005,60,self-employed,graduate,single,1
+33,30569,838,96918,24,employed,graduate,married,0
+47,21540,708,103523,120,unemployed,not graduate,married,1
+37,67394,647,160047,360,unemployed,graduate,married,1
+55,32766,613,163270,60,employed,not graduate,single,0
+44,52435,663,67843,180,employed,graduate,single,0
+33,57515,533,234801,120,employed,not graduate,married,0
+40,61332,648,286818,240,self-employed,not graduate,married,0
+34,86586,660,311384,60,self-employed,not graduate,married,0
+46,82128,599,81468,24,self-employed,graduate,single,0
+24,59724,736,117622,24,employed,graduate,single,1
+29,43433,663,38459,120,self-employed,not graduate,married,1
+42,57175,632,183409,180,employed,not graduate,married,1
+50,40210,655,200715,60,self-employed,graduate,single,0
+22,49108,706,107369,24,employed,graduate,single,1
+51,200603,685,247394,24,self-employed,graduate,married,0
+36,59343,627,101410,84,unemployed,not graduate,married,0
+22,67854,689,208217,240,employed,not graduate,married,1
+22,38072,676,116512,60,self-employed,graduate,single,0
+22,90222,594,138418,120,employed,graduate,single,0
+37,79232,658,307275,84,self-employed,graduate,single,0
+37,79513,723,71248,180,employed,graduate,single,0
+44,60321,722,199281,180,unemployed,graduate,married,1
+32,90861,662,219487,36,employed,not graduate,married,0
+26,102318,730,109714,120,unemployed,graduate,married,1
+33,62414,606,209382,180,self-employed,graduate,single,0
+38,51159,608,180525,240,employed,graduate,single,0
+40,84735,661,210150,84,self-employed,graduate,married,0
+30,34473,792,141027,36,self-employed,graduate,married,1
+47,37836,692,105635,84,unemployed,graduate,single,0
+31,52751,659,94207,120,employed,graduate,single,0
+29,22681,795,108669,36,employed,not graduate,single,1
+32,81944,658,389086,360,employed,graduate,married,0
+48,33474,847,31140,36,self-employed,graduate,single,1
+36,42798,641,203605,240,employed,graduate,single,0
+31,48696,604,194281,60,employed,not graduate,single,0
+47,55251,667,54140,12,employed,graduate,single,1
+59,45623,661,129430,84,employed,not graduate,single,0
+40,52381,619,34429,84,employed,not graduate,single,0
+50,52584,850,165632,180,self-employed,not graduate,single,1
+48,43324,703,203594,84,self-employed,graduate,married,1
+31,36805,714,79386,24,employed,not graduate,married,1
+38,93035,645,259457,240,employed,graduate,single,0
+25,18916,636,28828,84,unemployed,graduate,single,0
+35,48880,756,143426,36,employed,graduate,married,0
+31,42853,554,176193,180,employed,graduate,married,1
+33,66795,594,98099,24,employed,graduate,single,0
+30,26182,661,78302,24,self-employed,graduate,single,0
+35,42197,781,88440,84,employed,graduate,single,1
+43,51473,651,198964,84,self-employed,graduate,married,0
+36,92506,711,338495,84,self-employed,graduate,single,0
+22,63965,682,233123,240,employed,not graduate,single,1
+30,29979,777,65957,36,unemployed,graduate,married,1
+22,42457,561,135724,360,self-employed,graduate,married,0
+40,84374,735,289392,12,employed,graduate,single,0
+43,29721,665,105915,24,employed,graduate,married,1
+40,52087,749,160878,36,employed,graduate,single,0
+30,53929,618,237321,24,employed,graduate,single,1
+40,44672,681,72350,60,employed,graduate,single,0
+33,208537,672,156638,180,unemployed,graduate,married,0
+26,44074,604,212933,180,employed,graduate,single,0
+45,67838,583,52459,120,employed,graduate,married,0
+46,36932,636,168531,12,self-employed,graduate,single,0
+47,70535,689,229611,180,employed,graduate,married,0
+31,83733,623,388046,60,unemployed,graduate,single,0
+49,40377,655,122838,120,self-employed,graduate,single,0
+33,52714,538,221110,120,employed,graduate,married,1
+44,34625,652,129698,36,employed,graduate,married,0
+32,30570,756,87522,84,unemployed,graduate,single,0
+35,90980,732,194238,240,self-employed,graduate,married,0
+22,41068,673,21062,36,unemployed,not graduate,married,0
+34,16206,698,26400,120,employed,graduate,married,1
+38,130964,617,600000,360,unemployed,graduate,single,0
+33,36277,801,63106,60,self-employed,graduate,single,1
+55,47897,835,186000,60,employed,not graduate,married,0
+26,123063,692,343129,60,employed,graduate,single,1
+32,50469,850,95301,180,self-employed,graduate,married,1
+28,49927,628,247633,60,employed,not graduate,married,0
+32,29316,586,20854,60,employed,graduate,married,0
+48,23922,626,74621,36,self-employed,not graduate,married,1
+52,49851,663,128457,360,employed,graduate,married,1
+30,64952,850,54843,180,employed,graduate,single,1
+30,63118,658,92368,84,employed,graduate,married,1
+26,42589,615,154346,360,employed,graduate,single,1
+51,54727,612,54041,120,unemployed,not graduate,married,1
+49,21620,765,88741,360,self-employed,graduate,married,0
+36,68192,754,225904,36,employed,not graduate,married,1
+24,58729,643,56019,36,unemployed,graduate,single,1
+24,145339,539,260253,180,unemployed,graduate,single,0
+39,54379,595,60757,60,employed,not graduate,married,1
+43,33815,809,138276,60,self-employed,graduate,married,1
+22,52819,731,153086,120,employed,not graduate,married,1
+34,45986,684,23578,84,unemployed,graduate,single,0
+54,67329,820,198153,60,self-employed,not graduate,married,1
+35,54909,826,146750,60,self-employed,graduate,single,0
+52,28854,677,97925,60,employed,graduate,married,1
+44,23911,678,15704,24,unemployed,not graduate,married,0
+27,61787,636,40743,36,employed,graduate,single,0
+35,108180,658,224165,84,employed,graduate,married,0
+36,56368,568,202835,120,employed,graduate,married,0
+28,81360,568,284720,60,self-employed,not graduate,single,0
+28,89895,550,157512,60,employed,graduate,married,0
+53,61907,761,91145,120,unemployed,not graduate,married,0
+28,36053,562,128855,36,self-employed,not graduate,married,1
+48,59733,826,37154,60,employed,graduate,married,0
+33,99065,625,297742,36,employed,graduate,single,0
+37,70611,810,170062,120,employed,not graduate,married,1
+43,78757,652,124112,24,self-employed,graduate,single,0
+32,42990,562,122149,60,self-employed,graduate,single,0
+43,48963,776,72330,84,employed,not graduate,single,1
+22,51053,785,155172,180,self-employed,graduate,single,0
+42,52803,612,61799,120,employed,graduate,single,0
+22,97146,655,225924,240,self-employed,not graduate,single,0
+35,16754,612,46859,120,unemployed,graduate,married,0
+46,55009,670,35351,60,self-employed,graduate,married,1
+44,52065,688,169118,36,self-employed,graduate,single,1
+25,27289,653,105783,24,self-employed,not graduate,married,1
+26,75802,543,364026,36,employed,not graduate,single,0
+31,37712,636,53327,24,employed,graduate,married,0
+39,45319,732,65219,60,employed,graduate,single,0
+22,136542,664,255570,120,employed,graduate,married,0
+37,89768,655,404713,120,self-employed,graduate,single,0
+41,72203,610,168294,60,self-employed,graduate,married,0
+35,65538,634,121774,84,unemployed,not graduate,married,0
+43,49894,785,191359,36,employed,graduate,single,1
+40,147220,594,98778,84,self-employed,not graduate,single,0
+32,80909,734,240272,84,employed,graduate,single,1
+22,37243,683,94070,60,employed,graduate,single,1
+39,26901,698,89092,36,self-employed,graduate,married,0
+28,71927,625,272599,360,unemployed,graduate,single,0
+32,52683,653,103387,84,self-employed,not graduate,married,0
+42,26516,679,89196,84,employed,not graduate,married,1
+52,67123,640,191936,12,self-employed,not graduate,married,0
+37,47357,704,52227,36,employed,graduate,married,1
+43,70638,714,315594,60,unemployed,not graduate,single,0
+23,67566,842,263213,360,self-employed,graduate,single,1
+40,39969,700,185753,36,employed,not graduate,married,0
+37,74341,536,278170,60,employed,graduate,single,0
+50,42236,767,67646,360,employed,graduate,married,1
+32,43632,664,106347,60,unemployed,graduate,married,1
+35,41517,830,93035,60,employed,graduate,single,1
+48,95366,790,63055,84,self-employed,graduate,married,0
+37,47085,642,110530,60,self-employed,not graduate,married,0
+26,107604,734,221132,360,employed,not graduate,single,0
+63,132156,635,68411,24,employed,not graduate,married,0
+27,37445,680,161464,120,unemployed,graduate,married,0
+37,15000,730,17211,36,employed,graduate,single,1
+41,91331,763,251551,180,employed,graduate,married,0
+40,45661,747,184061,180,self-employed,graduate,single,0
+36,35133,685,113134,180,self-employed,graduate,single,0
+36,40361,850,50938,180,unemployed,graduate,married,1
+35,44028,652,144497,120,employed,graduate,married,1
+26,103631,559,405112,24,employed,graduate,married,0
+59,58685,573,255070,24,employed,graduate,single,0
+35,102929,790,199058,60,employed,not graduate,married,1
+43,69363,674,45269,60,employed,graduate,single,1
+34,46415,691,150188,60,employed,not graduate,married,0
+34,44570,639,67566,120,employed,graduate,single,0
+33,71740,646,287966,120,employed,not graduate,married,0
+22,81651,620,290634,360,employed,not graduate,married,1
+36,89178,715,354869,60,self-employed,not graduate,married,0
+33,47535,672,230729,120,self-employed,not graduate,single,0
+49,59136,712,185123,120,employed,not graduate,single,1
+26,72549,705,331506,360,employed,graduate,married,0
+32,44712,648,151507,120,employed,graduate,married,1
+29,30715,570,40477,36,employed,graduate,married,0
+52,36201,564,148311,12,employed,graduate,married,0
+29,48025,850,173929,360,employed,graduate,single,0
+43,75440,790,369710,120,employed,graduate,single,0
+47,101670,780,162208,180,employed,graduate,single,1
+36,27500,629,54974,120,employed,graduate,married,1
+24,40188,680,168657,120,employed,graduate,married,0
+24,45300,618,35470,120,employed,graduate,single,1
+46,80608,581,269988,240,self-employed,not graduate,married,0
+25,41603,635,121049,240,self-employed,not graduate,single,1
+41,43701,779,55050,60,self-employed,graduate,married,1
+39,26742,743,33241,12,employed,graduate,married,1
+41,68989,607,286020,12,self-employed,graduate,single,0
+42,49976,656,28461,60,employed,graduate,married,0
+28,39064,736,150817,180,employed,not graduate,single,0
+28,47583,637,180672,180,self-employed,graduate,married,0
+45,95177,685,325844,60,employed,not graduate,married,0
+31,32779,710,76795,60,employed,graduate,married,0
+22,35566,709,22315,84,self-employed,not graduate,married,0
+44,101328,699,416254,180,unemployed,graduate,married,0
+27,56268,630,59963,84,unemployed,graduate,married,1
+42,75726,638,133546,24,employed,not graduate,single,0
+51,66229,594,315284,60,employed,graduate,single,0
+38,53227,562,98915,84,self-employed,not graduate,married,0
+47,45517,671,75017,84,employed,graduate,married,0
+39,82107,741,400695,180,self-employed,graduate,married,0
+53,96874,576,85897,240,employed,graduate,single,0
+27,93161,700,113945,24,employed,not graduate,single,1
+37,29949,738,74046,36,employed,graduate,married,1
+44,104032,542,420760,60,self-employed,not graduate,married,0
+36,45298,659,202917,36,employed,not graduate,married,0
+49,37141,803,144863,60,employed,not graduate,married,1
+33,49778,721,243553,12,employed,graduate,married,1
+58,82089,539,47267,24,employed,not graduate,single,0
+59,70985,729,233383,180,employed,not graduate,married,0
+40,47681,623,48804,24,self-employed,graduate,married,0
+43,82358,731,378569,180,employed,graduate,married,0
+49,58100,628,273586,60,self-employed,graduate,single,0
+26,40680,676,75812,60,unemployed,graduate,married,0
+24,38024,639,160639,24,employed,not graduate,married,0
+50,66510,680,221893,12,employed,graduate,married,0
+40,51986,637,49501,60,self-employed,graduate,single,0
+35,27234,663,87488,180,employed,graduate,married,0
+38,82750,591,404834,240,employed,graduate,single,1
+22,42610,716,80380,24,unemployed,graduate,married,0
+36,120097,693,60665,12,unemployed,not graduate,married,0
+30,26862,558,131504,36,self-employed,graduate,single,0
+47,49495,754,116952,120,employed,graduate,single,1
+47,38177,666,93121,36,self-employed,not graduate,married,0
+43,33265,692,123305,36,self-employed,graduate,single,0
+41,42472,737,136748,180,employed,graduate,married,0
+23,131305,704,244088,180,self-employed,graduate,married,1
+43,58202,767,55286,120,employed,not graduate,single,1
+44,36466,658,154000,36,employed,not graduate,single,0
+50,21713,757,58086,60,employed,graduate,married,0
+59,22909,689,80780,36,employed,graduate,single,1
+22,41430,718,181143,120,employed,graduate,married,1
+34,39464,710,22879,120,self-employed,graduate,married,1
+30,48434,773,211522,24,unemployed,graduate,single,1
+39,17394,734,67542,180,employed,not graduate,married,1
+38,51748,646,246356,60,self-employed,not graduate,single,0
+35,90568,631,140485,120,unemployed,graduate,single,0
+48,121956,676,237924,24,employed,not graduate,single,0
+26,21010,622,73044,60,employed,not graduate,married,0
+27,36290,601,169331,12,employed,graduate,single,0
+27,35343,520,175549,120,employed,graduate,single,0
+34,58271,563,138412,24,self-employed,not graduate,single,0
+25,29440,828,86157,60,employed,graduate,married,1
+37,125634,630,159238,120,employed,not graduate,married,0
+36,55368,822,200592,120,employed,graduate,married,0
+30,50941,710,217424,84,employed,graduate,married,1
+46,120133,676,491815,120,unemployed,not graduate,married,0
+37,53743,567,110511,120,employed,graduate,single,0
+48,66181,680,319964,84,employed,graduate,single,0
+36,37219,821,38765,60,employed,graduate,married,1
+37,27302,796,74339,12,employed,graduate,married,1
+32,39927,700,119608,60,employed,graduate,single,1
+37,161698,593,471238,12,employed,graduate,married,0
+45,74347,608,290734,60,employed,graduate,single,1
+33,62147,616,201557,60,employed,graduate,married,1
+43,33250,775,28165,36,self-employed,graduate,married,1
+29,85444,802,111874,120,self-employed,not graduate,married,0
+45,27478,694,79550,120,self-employed,graduate,single,1
+32,24747,657,89719,84,self-employed,graduate,married,1
+46,40968,796,115275,240,self-employed,graduate,single,0
+38,143953,606,302270,36,employed,graduate,married,0
+53,139936,683,102168,36,employed,not graduate,married,1
+26,43233,714,174508,36,employed,graduate,single,0
+23,38673,615,105862,84,employed,graduate,married,1
+31,23856,632,69768,36,self-employed,not graduate,married,0
+24,56331,626,147041,180,employed,not graduate,married,0
+24,58747,786,99520,60,self-employed,not graduate,single,1
+44,80400,823,140191,60,unemployed,not graduate,married,0
+37,85421,688,67119,84,employed,not graduate,married,0
+33,49084,659,180835,60,unemployed,graduate,single,0
+34,71540,635,123294,120,employed,graduate,single,1
+32,38165,680,70358,120,unemployed,graduate,single,1
+54,70864,638,352247,120,employed,graduate,single,0
+30,42040,672,94008,84,employed,graduate,single,1
+24,68167,710,190740,60,employed,graduate,married,0
+45,65463,649,146580,60,employed,not graduate,married,1
+35,56072,665,101258,120,employed,not graduate,single,0
+58,80601,666,42422,60,unemployed,not graduate,single,0
+32,24705,656,107392,60,self-employed,graduate,single,1
+46,31810,646,83634,36,employed,graduate,single,1
+48,47333,737,177002,120,employed,graduate,married,0
+32,26327,547,126736,24,employed,graduate,married,1
+30,44203,798,22664,360,employed,not graduate,single,1
+45,44922,690,158919,24,unemployed,not graduate,married,0
+43,104280,725,107813,60,employed,not graduate,single,0
+23,58178,734,148984,36,employed,not graduate,single,0
+26,90645,626,390727,36,employed,not graduate,married,0
+22,62996,611,51765,60,employed,graduate,single,0
+43,41446,602,205292,120,employed,graduate,single,0
+35,57922,661,180355,36,self-employed,graduate,single,0
+36,78019,732,177685,36,self-employed,graduate,married,0
+22,98390,636,57833,24,unemployed,graduate,single,0
+27,50708,725,159258,60,self-employed,graduate,married,0
+33,23771,502,64823,240,employed,not graduate,married,0
+31,22950,651,33711,60,self-employed,graduate,married,0
+39,46018,767,124571,120,unemployed,not graduate,single,0
+43,16832,667,9384,60,self-employed,not graduate,single,0
+60,132926,617,600000,60,unemployed,graduate,married,0
+37,73018,630,145635,180,self-employed,not graduate,single,0
+49,39425,452,104909,12,unemployed,graduate,married,0
+29,31106,604,125403,180,employed,graduate,single,0
+22,90586,759,335847,60,self-employed,graduate,married,0
+34,31044,636,139651,60,employed,not graduate,single,0
+22,32561,645,154207,240,employed,graduate,married,0
+38,36939,505,49915,60,self-employed,graduate,single,0
+30,57356,557,129440,360,unemployed,not graduate,married,0
+22,73894,769,265329,240,unemployed,not graduate,single,0
+55,98354,726,69104,36,employed,graduate,single,0
+32,91352,582,340400,60,self-employed,graduate,married,0
+22,54197,632,28289,180,self-employed,graduate,married,0
+46,90242,677,416322,36,employed,not graduate,single,0
+30,38735,590,144549,120,employed,graduate,single,1
+48,21797,529,66366,24,employed,graduate,married,0
+30,38732,668,94120,36,self-employed,graduate,married,0
+32,36202,722,179059,84,employed,graduate,married,0
+41,39498,724,150657,120,unemployed,graduate,single,1
+43,33533,745,138585,120,employed,graduate,single,0
+45,43021,563,181300,84,unemployed,graduate,married,0
+37,73866,684,44204,36,employed,graduate,single,0
+43,127724,659,95292,60,self-employed,graduate,single,1
+45,22864,673,31841,36,employed,graduate,single,1
+40,28456,664,98129,36,employed,not graduate,married,0
+36,36471,630,120637,60,self-employed,not graduate,married,0
+23,79449,453,155977,84,unemployed,graduate,married,0
+43,48899,767,238553,36,self-employed,not graduate,married,1
+38,37719,704,34663,12,employed,graduate,married,1
+33,77525,568,309731,120,employed,graduate,married,0
+50,87395,715,232815,12,employed,not graduate,married,0
+23,53670,646,127989,360,employed,not graduate,single,0
+54,36022,648,22155,60,self-employed,not graduate,married,0
+37,62015,622,234112,12,self-employed,graduate,single,0
+41,48212,720,191502,180,self-employed,not graduate,married,0
+34,48025,620,92943,84,unemployed,graduate,single,1
+22,41931,597,118510,180,self-employed,graduate,married,0
+36,86033,764,277799,60,self-employed,graduate,single,0
+41,61386,666,132250,60,employed,not graduate,single,0
+44,90930,668,297351,120,employed,graduate,married,1
+36,105679,731,259291,60,self-employed,not graduate,single,0
+22,68151,629,303361,84,unemployed,graduate,married,0
+22,42056,644,157008,36,employed,not graduate,single,0
+58,91141,702,90890,60,employed,not graduate,married,0
+27,68379,564,280231,24,self-employed,not graduate,married,0
+52,199124,696,401986,120,employed,graduate,married,1
+28,63262,623,297967,60,employed,graduate,single,1
+36,76791,744,246896,360,unemployed,graduate,married,0
+44,62643,720,39095,36,self-employed,graduate,single,1
+29,51557,711,196155,60,employed,graduate,married,0
+53,47600,559,51803,60,unemployed,graduate,married,0
+38,62763,672,279151,120,employed,graduate,married,0
+42,70304,591,335173,180,unemployed,graduate,single,0
+35,96489,677,350124,60,employed,graduate,single,0
+44,63223,506,183215,60,employed,not graduate,married,0
+53,42982,564,137941,120,employed,graduate,single,1
+36,46008,769,111792,36,employed,not graduate,married,1
+55,27960,707,24496,84,unemployed,not graduate,married,0
+31,124319,653,581787,120,employed,graduate,married,0
+45,41332,611,81892,36,employed,not graduate,married,0
+42,87879,598,167656,120,employed,graduate,married,0
+27,62210,695,84665,120,self-employed,not graduate,single,0
+40,63061,654,313150,24,self-employed,graduate,married,1
+38,51086,795,242226,60,unemployed,graduate,single,1
+29,36537,666,75720,60,employed,graduate,single,1
+41,33380,684,55745,120,employed,graduate,single,0
+39,128570,575,530243,84,employed,not graduate,single,0
+37,57353,652,137747,60,employed,not graduate,single,0
+37,95095,693,461690,60,unemployed,not graduate,married,0
+37,108277,652,493253,12,self-employed,not graduate,married,0
+34,44115,643,172821,12,employed,not graduate,married,1
+39,66953,704,60569,36,employed,graduate,single,1
+31,55409,793,202773,24,unemployed,not graduate,married,1
+64,30375,690,150132,24,employed,graduate,single,1
+23,49377,765,107632,84,employed,graduate,single,1
+32,72675,726,324643,84,employed,graduate,married,0
+32,42213,761,98636,12,employed,not graduate,single,1
+58,46054,634,224327,84,employed,graduate,married,1
+24,49677,664,170946,24,employed,graduate,married,1
+42,155712,664,145474,60,employed,graduate,single,1
+40,21654,720,57506,360,self-employed,graduate,married,1
+41,69621,739,50390,84,employed,graduate,married,1
+50,47730,689,108721,12,employed,not graduate,married,1
+50,39327,745,181659,60,unemployed,not graduate,married,0
+33,47148,637,72839,120,self-employed,graduate,single,0
+39,75636,746,361355,36,employed,graduate,single,1
+22,77828,756,73909,360,employed,graduate,married,1
+38,59456,730,207599,60,unemployed,graduate,married,1
+30,93561,690,453357,12,employed,graduate,married,0
+36,102172,733,351848,84,employed,not graduate,single,0
+22,81486,612,370396,120,unemployed,graduate,single,0
+42,41229,694,204480,60,employed,graduate,married,0
+22,69370,702,235046,240,self-employed,graduate,married,0
+39,69536,580,279547,240,employed,graduate,single,0
+25,36032,715,23202,24,self-employed,graduate,single,1
+29,24717,586,59886,24,employed,not graduate,married,0
+49,19704,647,35411,60,employed,not graduate,single,0
+43,56102,682,236124,84,employed,not graduate,married,1
+49,62882,625,223174,84,employed,not graduate,married,0
+53,30004,686,97958,36,unemployed,graduate,single,0
+30,91401,684,428854,360,employed,not graduate,married,0
+52,58460,618,52608,60,employed,graduate,married,1
+23,106375,722,509779,180,self-employed,graduate,single,0
+45,65203,622,62167,180,self-employed,graduate,single,0
+33,31787,850,65531,24,employed,graduate,married,1
+28,68127,671,227287,36,employed,graduate,single,1
+44,75739,592,154253,36,unemployed,graduate,single,1
+47,41199,606,147138,240,self-employed,not graduate,single,0
+47,26342,766,105088,60,self-employed,not graduate,single,0
+40,56962,649,240851,180,unemployed,graduate,single,0
+39,32845,577,42929,60,self-employed,graduate,married,0
+43,94887,744,125188,60,employed,not graduate,married,0
+41,44196,648,32502,240,employed,graduate,single,0
+43,128322,729,347602,60,employed,graduate,single,1
+40,18730,750,20957,120,self-employed,graduate,married,1
+46,57953,700,112062,60,unemployed,graduate,married,0
+22,110712,850,474063,24,employed,graduate,single,1
+36,34712,550,165540,24,employed,not graduate,married,0
+24,50031,618,210097,36,employed,not graduate,married,0
+40,44288,660,22273,120,unemployed,not graduate,single,1
+54,38488,849,117623,60,employed,graduate,single,1
+33,61225,814,76529,60,employed,not graduate,single,0
+39,28347,776,62104,24,employed,not graduate,single,1
+45,51252,620,124318,84,employed,graduate,married,0
+22,70122,629,332605,180,employed,graduate,single,1
+32,48652,617,163072,84,employed,graduate,married,0
+41,32856,621,56001,360,employed,graduate,married,0
+22,90680,791,307638,12,employed,graduate,single,0
+28,78051,661,373348,12,employed,graduate,single,0
+49,32189,671,24663,84,employed,graduate,single,1
+48,28365,738,118337,36,employed,graduate,married,0
+41,33659,555,49681,120,self-employed,graduate,single,1
+46,71156,683,84603,120,employed,not graduate,single,1
+40,62179,597,282597,24,employed,graduate,single,0
+43,80421,657,40879,240,employed,graduate,single,0
+34,46024,636,176496,12,employed,graduate,married,1
+39,34119,632,30452,120,employed,not graduate,single,0
+31,85769,696,281406,60,employed,graduate,single,1
+50,41079,696,135315,120,unemployed,not graduate,single,0
+53,59472,663,260635,24,employed,graduate,single,0
+51,24960,707,104875,240,employed,graduate,single,1
+33,40745,614,145999,240,employed,graduate,married,0
+28,89742,731,198550,84,employed,graduate,married,1
+50,37868,664,47290,84,employed,not graduate,single,1
+43,81409,643,273580,84,self-employed,not graduate,single,0
+41,16890,620,46217,84,self-employed,graduate,single,0
+31,40958,661,34844,84,employed,not graduate,married,0
+42,49727,820,238691,84,employed,graduate,married,0
+27,129478,675,247935,180,employed,graduate,single,0
+44,30196,594,15388,84,employed,graduate,single,0
+51,75772,748,345338,36,self-employed,graduate,married,1
+54,91900,644,284589,240,employed,not graduate,single,0
+45,37769,701,143475,36,employed,graduate,married,0
+24,44946,634,53350,36,unemployed,graduate,married,1
+39,58151,776,134952,360,employed,graduate,married,0
+59,25829,635,87890,36,employed,graduate,married,0
+29,43150,784,70306,24,self-employed,graduate,married,0
+37,102544,601,374977,84,employed,not graduate,single,0
+52,70356,658,109140,180,employed,graduate,single,0
+44,50092,784,72186,24,employed,graduate,single,1
+62,57327,692,31662,60,unemployed,graduate,married,0
+30,72435,850,128107,24,employed,graduate,married,1
+28,79714,659,128364,60,employed,graduate,married,1
+50,41019,699,161598,60,employed,not graduate,single,1
+26,116699,822,357530,24,employed,not graduate,married,0
+36,104628,566,136038,240,self-employed,graduate,single,0
+37,76010,557,232330,84,employed,not graduate,single,0
+48,35543,620,53829,180,employed,graduate,single,1
+44,32529,741,78549,240,employed,graduate,married,1
+42,46013,559,206917,240,self-employed,not graduate,married,0
+33,55847,724,208680,120,employed,not graduate,married,1
+50,22376,719,76748,60,unemployed,not graduate,married,0
+65,69379,831,122570,180,self-employed,graduate,single,1
+44,103128,758,109379,84,employed,graduate,married,0
+38,72275,707,281024,36,self-employed,graduate,single,0
+25,38637,781,118055,60,unemployed,graduate,married,1
+31,36417,720,120264,60,employed,not graduate,single,0
+35,62939,645,307646,60,unemployed,graduate,single,1
+32,50178,594,103740,120,employed,graduate,married,0
+37,67610,637,277428,60,self-employed,graduate,single,0
+55,73193,676,220699,36,unemployed,graduate,married,0
+50,93521,693,145768,24,employed,graduate,single,1
+36,30759,519,22700,180,self-employed,graduate,single,0
+25,60524,663,198037,60,employed,graduate,single,1
+51,45173,682,83085,60,self-employed,graduate,single,0
+37,51569,721,187177,120,self-employed,graduate,married,1
+22,83466,802,304924,180,employed,graduate,single,1
+45,88129,693,224691,84,employed,not graduate,single,0
+48,109012,611,317637,84,employed,graduate,married,0
+22,67023,543,222480,36,employed,graduate,married,0
+29,51276,731,133764,240,employed,graduate,single,1
+36,47741,614,212359,84,employed,not graduate,single,0
+45,22756,745,19153,120,employed,not graduate,married,1
+32,105859,784,519681,24,employed,graduate,single,0
+29,46122,564,30003,84,self-employed,graduate,single,0
+45,69769,721,100218,60,self-employed,graduate,married,0
+33,76076,776,280521,60,self-employed,not graduate,married,0
+43,29066,756,25645,120,employed,graduate,single,1
+26,34143,522,57352,120,unemployed,graduate,single,0
+24,117419,615,140068,60,employed,not graduate,single,0
+45,62643,583,235291,180,employed,not graduate,married,0
+40,40526,719,125841,36,employed,graduate,single,1
+47,50859,710,40186,84,self-employed,graduate,single,0
+32,93257,477,239726,36,employed,graduate,single,0
+30,86435,657,124316,36,employed,graduate,married,1
+51,26028,740,126356,180,unemployed,graduate,single,0
+22,122656,691,120893,12,employed,not graduate,married,1
+50,87822,690,280261,240,employed,not graduate,married,0
+51,50199,652,133946,60,unemployed,graduate,single,0
+46,29855,600,92591,120,employed,graduate,single,0
+31,91766,678,440863,24,employed,graduate,married,0
+29,68748,683,139955,84,unemployed,graduate,single,0
+35,26136,726,101131,240,unemployed,not graduate,married,0
+25,48240,732,121256,84,employed,graduate,married,1
+28,250000,686,600000,60,self-employed,graduate,married,0
+44,54625,762,117195,120,employed,graduate,married,0
+44,37384,651,56900,120,employed,graduate,single,0
+27,32720,571,28671,24,employed,graduate,single,0
+44,131406,715,125871,120,employed,not graduate,single,0
+42,82774,689,398758,120,self-employed,not graduate,married,0
+53,109504,717,443278,120,self-employed,graduate,married,1
+43,61334,585,98276,60,employed,not graduate,married,0
+48,101418,814,292201,60,employed,graduate,single,1
+42,35448,733,131655,360,employed,not graduate,married,0
+47,58764,658,122606,84,unemployed,graduate,married,0
+25,62537,609,155088,84,employed,graduate,single,0
+36,108144,760,403671,360,self-employed,not graduate,single,0
+37,63539,597,96804,36,employed,graduate,married,1
+35,39626,849,113669,60,employed,graduate,married,0
+42,55940,634,80855,120,self-employed,graduate,single,0
+44,23430,809,12039,120,self-employed,graduate,married,1
+41,16975,666,61215,360,employed,graduate,married,0
+36,82098,798,302341,120,self-employed,graduate,single,1
+30,44919,624,223730,60,unemployed,not graduate,married,0
+48,47538,681,62492,60,employed,graduate,married,0
+41,82081,740,314215,24,employed,graduate,married,0
+27,108934,729,519163,240,employed,graduate,married,1
+36,70773,762,240671,24,self-employed,not graduate,married,0
+22,142064,643,600000,84,employed,graduate,married,0
+38,69657,686,346542,60,employed,graduate,single,0
+36,63013,773,258813,24,employed,graduate,married,0
+32,61095,627,305278,36,unemployed,not graduate,single,0
+53,28488,722,94472,84,employed,not graduate,single,0
+26,87378,663,239131,12,self-employed,graduate,married,0
+45,15950,695,73838,360,employed,not graduate,married,0
+59,40411,686,171314,240,unemployed,graduate,single,0
+48,54801,620,54554,24,employed,graduate,single,1
+37,36501,660,67974,180,employed,graduate,single,0
+26,43222,690,72306,60,unemployed,graduate,married,0
+24,135901,672,590989,24,unemployed,graduate,married,1
+33,94090,797,145802,60,employed,graduate,married,1
+31,38448,755,71828,180,employed,graduate,single,0
+30,42839,701,121429,120,self-employed,graduate,single,1
+34,28609,622,24104,36,unemployed,graduate,married,0
+36,77072,618,371913,120,employed,not graduate,single,0
+42,47816,828,129570,120,employed,not graduate,married,1
+25,20267,604,27501,120,self-employed,graduate,single,0
+31,56976,688,97924,84,self-employed,graduate,married,1
+36,67473,707,276057,180,self-employed,graduate,single,0
+36,87690,656,294027,84,employed,graduate,single,0
+56,52225,604,135305,24,employed,graduate,single,0
+40,44966,621,89581,180,unemployed,graduate,married,0
+22,146258,639,600000,60,unemployed,not graduate,single,0
+42,54355,626,216144,120,self-employed,graduate,single,0
+43,77635,779,289695,120,employed,graduate,married,1
+36,41366,679,103704,60,employed,graduate,married,1
+25,76493,640,375979,36,self-employed,not graduate,single,0
+55,26165,688,96687,120,employed,graduate,married,0
+27,43000,730,103471,180,unemployed,not graduate,married,1
+44,29609,654,142788,180,employed,graduate,married,1
+40,40035,747,181389,84,self-employed,graduate,married,0
+44,101238,584,387725,36,unemployed,graduate,married,0
+55,39888,767,157616,60,employed,graduate,single,0
+43,77584,679,186692,120,employed,not graduate,married,1
+32,115685,676,321960,60,self-employed,graduate,single,0
+49,53434,628,72775,120,employed,not graduate,married,0
+31,89043,587,283092,60,employed,graduate,married,0
+39,70653,554,152937,12,self-employed,not graduate,married,0
+25,57424,622,118492,84,unemployed,not graduate,single,0
+27,78838,724,375822,84,employed,graduate,single,0
+38,135940,607,168772,84,employed,graduate,married,1
+41,39393,563,166824,36,employed,not graduate,married,0
+22,33536,611,59244,180,employed,graduate,married,1
+42,32566,651,20482,60,employed,not graduate,married,0
+29,89073,654,60755,120,employed,graduate,single,0
+50,95290,670,231678,84,self-employed,graduate,married,1
+34,41418,757,105411,60,employed,graduate,single,0
+26,18620,773,36143,120,unemployed,not graduate,single,0
+38,38662,830,135684,84,employed,not graduate,married,1
+28,71248,558,191232,84,employed,graduate,single,1
+50,52398,615,43674,84,self-employed,not graduate,married,0
+38,59288,732,122508,24,unemployed,not graduate,single,1
+36,41702,645,39985,240,employed,graduate,married,0
+43,89953,744,70444,60,employed,graduate,single,1
+27,64318,695,92449,36,employed,not graduate,married,1
+25,72637,798,265313,120,employed,graduate,married,0
+42,58661,758,213057,36,employed,graduate,single,1
+27,70416,759,308158,360,employed,not graduate,married,0
+26,68137,649,265999,60,employed,graduate,married,0
+46,34062,672,99111,36,employed,not graduate,single,0
+43,65285,657,124482,24,unemployed,not graduate,married,0
+25,80479,567,42344,12,self-employed,not graduate,single,0
+31,96526,790,329358,24,employed,graduate,single,0
+28,66706,735,120318,12,employed,graduate,single,1
+55,33435,654,54346,60,employed,graduate,married,0
+47,36110,777,176459,60,employed,graduate,married,0
+33,43583,632,55964,60,self-employed,not graduate,single,0
+43,59559,542,38472,36,unemployed,graduate,married,0
+24,50964,755,243213,24,unemployed,graduate,married,0
+31,30888,584,57977,24,unemployed,graduate,married,1
+39,30795,665,69916,36,unemployed,graduate,married,0
+42,18972,695,16395,60,unemployed,graduate,single,0
+37,15000,708,34774,24,employed,graduate,single,0
+40,50721,743,247264,60,employed,not graduate,single,0
+38,172838,723,600000,240,employed,graduate,single,1
+36,133037,721,350181,36,employed,not graduate,married,1
+35,33219,620,62572,36,employed,not graduate,married,1
+33,58393,702,125381,120,self-employed,graduate,married,1
+40,26048,567,84669,60,self-employed,not graduate,single,0
+42,28111,797,46243,12,employed,graduate,married,1
+39,29770,574,35240,120,employed,graduate,single,0
+26,48399,654,175834,120,employed,graduate,married,0
+28,49452,581,218212,360,employed,graduate,single,0
+41,61472,625,280123,240,unemployed,not graduate,single,0
+52,75478,681,323527,84,employed,not graduate,single,1
+39,45778,640,132193,120,self-employed,not graduate,married,0
+33,55165,765,223403,60,employed,graduate,single,1
+40,31353,697,146374,180,employed,graduate,married,0
+26,27660,645,16737,84,employed,not graduate,married,0
+51,25604,669,60283,60,self-employed,graduate,married,1
+39,74953,771,106325,12,self-employed,graduate,married,1
+31,45754,748,228104,84,employed,graduate,single,1
+36,21256,594,99542,84,unemployed,graduate,married,0
+32,52494,628,215741,180,employed,graduate,married,0
+51,29015,715,53139,36,unemployed,graduate,single,1
+35,124267,706,594550,180,employed,graduate,single,1
+39,40562,601,25620,12,employed,graduate,single,0
+43,76172,736,102541,84,self-employed,graduate,single,1
+30,93384,613,305919,60,employed,graduate,married,0
+39,33608,777,136735,60,employed,graduate,single,0
+40,56276,719,251910,60,employed,not graduate,married,0
+22,71448,595,132342,36,employed,graduate,married,0
+40,57398,640,129640,36,self-employed,not graduate,married,0
+37,64896,639,165272,180,unemployed,not graduate,single,1
+39,27866,691,17315,36,unemployed,graduate,married,0
+38,71468,664,313591,120,employed,not graduate,single,0
+40,42485,594,85852,120,employed,not graduate,married,0
+51,64519,575,90117,12,employed,graduate,married,0
+26,85818,721,200933,180,employed,graduate,married,0
+34,75690,701,279866,120,employed,graduate,married,0
+44,64496,687,285015,120,unemployed,not graduate,married,1
+42,74687,700,109729,180,unemployed,not graduate,single,0
+42,76435,633,97589,84,self-employed,not graduate,married,1
+65,114433,693,543216,360,employed,not graduate,married,0
+44,53261,850,158665,36,employed,graduate,single,1
+49,58804,768,126191,24,employed,not graduate,married,0
+34,86338,658,120608,120,employed,graduate,married,0
+28,42395,640,211068,36,employed,not graduate,married,0
+34,27788,465,103825,84,employed,graduate,married,0
+45,69328,760,102638,60,employed,graduate,married,1
+42,48873,738,44507,60,unemployed,not graduate,single,1
+42,29620,639,41372,180,employed,not graduate,married,0
+35,69582,572,112363,24,unemployed,graduate,single,0
+34,110809,593,110796,36,employed,graduate,married,1
+36,23983,713,36776,120,employed,graduate,single,1
+45,90324,673,92628,120,employed,not graduate,single,0
+46,15236,731,33516,180,employed,graduate,married,0
+27,44349,686,119204,36,employed,graduate,married,1
+45,135979,752,346580,180,employed,graduate,married,1
+31,45974,707,194536,84,unemployed,graduate,single,1
+42,56668,742,93104,180,employed,graduate,single,1
+36,79334,523,356362,24,self-employed,graduate,married,0
+53,22965,587,105330,60,employed,not graduate,single,0
+33,56164,652,270659,84,employed,not graduate,married,1
+39,55944,760,73534,84,employed,not graduate,married,1
+44,137469,821,220758,24,employed,graduate,single,1
+29,29206,667,96591,84,unemployed,graduate,married,0
+37,44767,634,50766,120,self-employed,not graduate,married,1
+35,34058,533,30151,60,self-employed,not graduate,single,0
+32,32299,744,26861,84,employed,graduate,married,1
+33,95196,638,307261,36,employed,not graduate,single,0
+49,54903,850,226258,180,unemployed,not graduate,married,0
+32,41036,624,68324,84,employed,not graduate,married,0
+43,41817,837,196577,84,employed,not graduate,married,1
+41,40879,736,166120,240,employed,graduate,single,1
+24,42748,602,36274,120,self-employed,graduate,married,0
+43,28789,697,67160,36,self-employed,graduate,married,1
+23,47602,737,38370,84,self-employed,graduate,single,0
+44,45269,663,209069,360,self-employed,not graduate,single,1
+32,37089,742,142518,12,employed,graduate,single,0
+38,58543,741,210137,84,unemployed,graduate,single,1
+25,61080,724,218187,36,employed,not graduate,married,0
+39,41014,678,73141,180,self-employed,not graduate,single,1
+47,50409,591,236968,84,employed,not graduate,single,0
+29,159422,674,600000,240,unemployed,graduate,single,0
+31,156406,693,598675,120,employed,not graduate,single,1
+42,31982,539,83478,12,employed,graduate,married,0
+42,34295,692,24418,84,employed,graduate,married,1
+22,31897,672,20012,240,employed,graduate,single,0
+58,91906,582,103082,36,employed,graduate,married,1
+43,44388,655,141195,24,self-employed,not graduate,married,0
+44,61073,656,249876,120,employed,graduate,married,0
+36,147043,824,600000,84,unemployed,graduate,single,0
+22,53893,696,69475,12,employed,not graduate,single,0
+44,77120,757,134179,36,self-employed,not graduate,single,0
+32,70277,671,52247,60,employed,graduate,single,0
+43,40371,539,199865,120,self-employed,not graduate,single,0
+35,92003,730,369310,60,employed,not graduate,single,0
+40,35424,630,94341,60,employed,not graduate,married,1
+30,105867,654,327133,180,unemployed,not graduate,single,0
+46,40387,601,122363,36,employed,not graduate,married,0
+26,42659,685,70157,120,employed,not graduate,married,0
+60,31437,759,41945,60,self-employed,graduate,married,1
+60,34127,749,62670,60,self-employed,graduate,single,0
+54,43766,798,70559,84,employed,graduate,single,1
+50,16063,809,48331,120,employed,not graduate,single,1
+37,48210,526,90968,240,unemployed,graduate,single,0
+49,42024,590,158861,36,self-employed,not graduate,single,0
+37,80418,544,245735,24,unemployed,graduate,married,0
+22,66935,727,193789,60,employed,graduate,single,1
+53,38031,628,181819,84,self-employed,graduate,single,0
+49,43076,643,84034,36,employed,graduate,single,0
+37,48179,663,161819,180,unemployed,graduate,married,0
+25,113888,708,56969,120,employed,graduate,married,1
+32,35912,568,137045,60,self-employed,not graduate,single,0
+22,37802,585,104388,60,employed,graduate,married,1
+47,30813,680,44300,12,employed,graduate,married,1
+22,25821,769,13086,84,self-employed,graduate,married,1
+40,63164,678,232522,84,employed,graduate,married,0
+29,59961,620,208793,180,unemployed,graduate,married,0
+23,102886,518,359517,84,employed,not graduate,single,0
+40,91190,751,225106,36,self-employed,not graduate,single,0
+34,179612,624,600000,36,employed,graduate,single,0
+46,52211,593,160340,36,employed,graduate,married,0
+25,47559,551,74906,240,employed,graduate,married,1
+30,28279,572,80155,120,employed,graduate,married,0
+22,76748,607,216096,180,employed,not graduate,married,1
+22,57484,662,241795,180,self-employed,graduate,married,0
+55,75029,589,183873,24,self-employed,not graduate,single,0
+58,30651,693,75474,120,self-employed,graduate,single,1
+38,64589,661,318412,120,employed,graduate,married,0
+29,60030,846,271640,36,employed,graduate,married,1
+35,58076,552,92357,60,employed,graduate,married,1
+46,38498,692,176949,120,self-employed,not graduate,married,0
+32,98190,693,110056,180,unemployed,graduate,married,1
+40,151017,602,600000,24,employed,not graduate,married,0
+37,31095,687,41199,180,self-employed,not graduate,married,0
+32,77669,737,187587,240,employed,graduate,married,1
+32,15000,687,73914,240,employed,graduate,single,0
+40,75682,783,70892,12,employed,graduate,married,1
+28,21267,516,91002,36,employed,graduate,married,0
+42,41669,616,113602,120,self-employed,not graduate,married,0
+33,28098,790,28082,60,unemployed,graduate,married,1
+39,48639,748,232796,24,employed,not graduate,single,0
+51,82404,720,244866,120,employed,graduate,single,1
+36,21404,772,95523,12,self-employed,graduate,single,0
+47,45263,536,199654,60,unemployed,not graduate,single,0
+22,41911,739,23715,240,self-employed,graduate,married,1
+33,119434,759,202056,60,employed,not graduate,married,1
+38,67230,630,135545,240,self-employed,graduate,married,0
+57,30073,850,87418,60,employed,not graduate,married,0
+22,42802,694,35243,60,unemployed,not graduate,single,0
+37,117954,515,265437,24,employed,not graduate,married,0
+52,77434,708,322580,60,self-employed,graduate,married,0
+30,34230,626,43792,60,employed,not graduate,married,1
+35,47404,767,173296,180,employed,graduate,married,1
+41,48167,721,123860,240,unemployed,not graduate,single,0
+39,41398,635,33870,12,self-employed,graduate,married,0
+53,23037,792,29906,24,employed,graduate,married,1
+42,38607,750,43804,84,unemployed,graduate,married,1
+51,108510,617,356860,60,unemployed,graduate,single,1
+34,44776,668,39983,36,employed,graduate,married,0
+30,51450,718,216280,36,employed,not graduate,single,1
+35,58119,652,240029,36,employed,graduate,married,1
+26,164237,654,141289,84,self-employed,not graduate,married,0
+42,54417,682,244707,12,employed,graduate,single,1
+34,93617,600,450880,120,employed,not graduate,married,1
+31,40171,512,27943,60,unemployed,not graduate,married,0
+42,47586,697,227293,60,unemployed,graduate,single,0
+26,54517,530,95817,84,self-employed,not graduate,married,0
+45,36788,605,128442,36,unemployed,not graduate,married,0
+33,48929,547,62955,180,self-employed,not graduate,single,0
+49,84459,556,352916,120,self-employed,graduate,married,0
+34,36308,711,155710,180,self-employed,graduate,married,1
+44,54178,663,265609,60,employed,not graduate,married,0
+39,77216,660,383485,60,employed,graduate,single,0
+45,35873,581,30182,36,employed,not graduate,married,0
+39,93686,630,324231,84,self-employed,graduate,married,0
+22,56187,708,97130,84,employed,not graduate,single,1
+48,49883,676,53130,60,employed,graduate,single,0
+37,19849,741,23214,24,employed,graduate,single,1
+45,44944,752,211864,36,employed,not graduate,married,1
+44,65237,661,233315,12,employed,not graduate,married,0
+30,129660,541,94272,60,self-employed,not graduate,married,0
+28,71965,623,354718,84,unemployed,not graduate,single,0
+44,95140,672,393418,360,employed,graduate,married,0
+34,29597,621,55977,36,employed,graduate,single,0
+47,50847,600,133163,24,employed,graduate,married,1
+36,99745,685,375997,36,self-employed,graduate,single,0
+48,34756,850,123110,36,self-employed,graduate,single,1
+42,87781,643,226814,120,employed,not graduate,married,0
+40,78171,679,219328,12,self-employed,graduate,single,0
+34,62153,581,43161,360,employed,graduate,single,0
+40,45965,773,126534,180,employed,graduate,married,1
+49,33085,745,67199,60,unemployed,graduate,married,0
+37,131622,740,234646,240,employed,graduate,single,1
+43,74304,781,127305,84,employed,not graduate,married,1
+38,64235,647,219700,360,employed,graduate,married,1
+39,44071,657,107165,36,self-employed,graduate,married,0
+55,55212,808,133398,360,unemployed,not graduate,single,0
+50,58827,727,71553,36,unemployed,graduate,married,1
+38,66167,513,319479,60,employed,not graduate,single,0
+40,78211,714,117916,240,employed,graduate,married,0
+30,36635,636,85267,60,self-employed,graduate,married,1
+36,26022,747,35283,36,employed,graduate,single,1
+41,56508,710,207053,24,unemployed,not graduate,married,0
+46,22615,549,55691,24,self-employed,graduate,married,0
+45,46081,700,108816,60,employed,graduate,married,0
+26,41999,695,186388,60,self-employed,graduate,single,0
+47,69277,707,271403,84,employed,not graduate,married,1
+37,145990,723,414529,180,employed,not graduate,married,0
+28,20490,792,53451,12,employed,graduate,married,1
+51,168905,711,600000,180,employed,not graduate,married,0
+52,48216,681,231633,84,self-employed,not graduate,married,0
+40,64466,766,236684,120,self-employed,graduate,married,0
+45,26704,848,104697,120,unemployed,graduate,married,0
+45,89182,748,405414,240,unemployed,graduate,married,0
+51,55311,695,267671,24,employed,not graduate,single,1
+45,52536,712,45718,84,employed,graduate,single,0
+24,20564,699,102573,240,self-employed,graduate,married,0
+58,56212,681,205938,120,unemployed,graduate,married,0
+48,82694,842,261920,24,employed,graduate,married,1
+32,48139,623,113572,84,employed,not graduate,single,0
+27,97450,766,196240,120,employed,graduate,married,0
+43,95458,670,393186,36,employed,not graduate,married,0
+35,39318,568,135448,84,self-employed,graduate,married,0
+41,120277,665,168769,180,employed,graduate,married,0
+45,55417,638,179805,84,self-employed,graduate,married,1
+32,55540,723,63051,36,self-employed,not graduate,married,1
+26,56925,686,155743,84,self-employed,graduate,single,0
+41,56086,603,175300,84,employed,graduate,single,0
+32,15000,790,50408,60,employed,not graduate,single,0
+39,49377,761,56965,120,self-employed,graduate,single,1
+24,27392,798,25479,60,self-employed,graduate,married,1
+35,122169,697,203312,180,employed,graduate,single,0
+45,119735,677,386939,120,unemployed,not graduate,single,1
+44,82947,732,389234,180,employed,graduate,single,0
+30,48086,636,192635,84,unemployed,graduate,single,0
+26,32728,689,126189,36,employed,graduate,married,0
+38,38995,666,77445,120,employed,graduate,married,0
+43,143103,570,143486,24,employed,graduate,married,0
+42,38326,689,172993,84,employed,graduate,married,0
+32,16683,646,45942,24,employed,graduate,married,0
+40,90679,661,86353,84,employed,graduate,married,1
+53,114720,707,333532,120,employed,not graduate,married,0
+40,124194,775,439565,60,self-employed,graduate,single,1
+22,91050,616,176596,60,employed,graduate,single,0
+40,98790,654,53506,24,self-employed,not graduate,single,0
+58,55629,622,183421,60,self-employed,not graduate,married,0
+25,19184,617,13053,60,employed,not graduate,single,0
+38,54936,635,134459,180,employed,graduate,single,0
+35,73923,665,311325,180,unemployed,graduate,single,0
+38,50633,723,252902,360,self-employed,graduate,single,0
+39,49492,704,107217,24,employed,graduate,married,1
+49,33454,600,19756,36,self-employed,graduate,married,1
+38,32831,777,89236,60,employed,graduate,single,1
+50,135818,750,236763,84,employed,graduate,single,1
+36,138298,612,600000,120,self-employed,graduate,married,0
+34,54104,771,200280,120,employed,graduate,married,1
+31,62365,704,144652,60,self-employed,graduate,married,1
+22,33175,668,130348,84,employed,not graduate,married,0
+40,74703,706,152052,360,self-employed,not graduate,single,0
+58,130590,678,371911,36,employed,graduate,single,1
+42,25219,720,117332,180,employed,graduate,married,1
+44,68318,694,95693,120,employed,graduate,married,1
+33,70934,654,135396,24,employed,graduate,married,0
+35,70530,528,316339,240,self-employed,not graduate,married,0
+47,123180,719,317613,180,employed,graduate,married,0
+58,149942,651,289462,120,employed,graduate,single,0
+52,48206,738,32194,24,employed,graduate,single,0
+46,75855,716,180936,24,employed,graduate,married,1
+38,56506,653,155544,120,self-employed,graduate,single,0
+40,39495,756,91964,24,employed,graduate,single,1
+30,62032,695,108467,24,unemployed,not graduate,married,0
+23,75792,692,163793,60,employed,graduate,single,0
+26,60383,669,204758,12,self-employed,graduate,single,0
+38,34870,806,157290,120,employed,graduate,single,0
+35,42968,626,147102,84,employed,graduate,married,1
+23,43133,655,146985,24,unemployed,graduate,married,0
+37,35552,587,148462,84,unemployed,graduate,married,0
+34,63371,734,78779,24,unemployed,not graduate,married,0
+26,66773,636,123859,24,employed,graduate,married,1
+34,88411,644,64333,60,employed,graduate,single,1
+34,35284,641,73156,60,self-employed,graduate,married,0
+31,40589,684,202730,60,employed,graduate,married,0
+47,117863,586,233593,84,self-employed,graduate,single,0
+22,49898,511,218003,60,employed,not graduate,married,0
+22,54998,714,48728,84,employed,graduate,married,1
+38,49634,521,127495,60,self-employed,graduate,single,0
+38,95465,744,198718,120,self-employed,not graduate,married,1
+42,97334,796,136960,84,employed,graduate,married,1
+32,94523,667,205708,36,employed,graduate,single,0
+28,54900,777,188348,120,self-employed,graduate,married,0
+37,35023,678,94785,120,employed,not graduate,married,1
+33,141861,799,600000,24,employed,graduate,married,1
+53,83129,645,380087,84,employed,not graduate,single,0
+34,43116,502,115055,120,self-employed,not graduate,married,0
+37,110404,674,542941,24,self-employed,not graduate,single,0
+62,41448,808,34157,240,employed,not graduate,married,1
+36,109683,720,191235,60,employed,not graduate,single,1
+43,113452,641,269471,120,employed,not graduate,married,1
+44,34175,704,106699,180,employed,not graduate,married,1
+45,72466,752,214259,360,employed,not graduate,married,0
+40,80105,673,244792,84,employed,not graduate,single,1
+39,200276,850,600000,120,self-employed,not graduate,married,0
+39,37378,641,65375,36,employed,graduate,married,0
+32,110887,755,463046,36,employed,graduate,married,1
+41,54648,737,164545,180,employed,graduate,married,1
+58,29124,627,78844,60,unemployed,not graduate,single,1
+50,51021,648,94254,180,self-employed,graduate,married,1
+41,54243,756,101342,24,employed,not graduate,married,1
+46,31906,690,71729,36,unemployed,not graduate,married,0
+29,63328,705,249246,36,employed,not graduate,married,0
+35,87457,557,231349,84,employed,graduate,married,0
+47,61028,729,72760,24,unemployed,not graduate,married,0
+52,41319,701,161945,60,employed,not graduate,married,0
+30,50300,675,175306,360,employed,not graduate,single,0
+33,54053,707,257917,120,employed,not graduate,married,0
+59,60394,649,174077,120,employed,graduate,single,0
+38,94364,635,325074,24,self-employed,graduate,married,0
+56,62067,661,164911,60,employed,graduate,married,0
+40,26866,645,95737,120,employed,not graduate,married,0
+40,40898,843,100712,12,employed,graduate,married,1
+34,58865,748,65949,60,employed,not graduate,single,0
+47,95040,607,469504,240,employed,not graduate,single,0
+51,103665,832,387876,24,employed,graduate,single,1
+27,131576,647,426150,240,unemployed,graduate,single,0
+34,57832,682,154202,36,employed,graduate,married,0
+47,79352,747,293715,36,employed,not graduate,married,1
+36,26180,532,28025,36,employed,graduate,single,0
+33,67167,662,132151,240,employed,graduate,married,1
+48,31646,636,33581,84,employed,not graduate,married,0
+49,52508,695,56031,120,self-employed,graduate,single,0
+33,246451,707,146900,60,employed,not graduate,single,1
+40,63055,674,246010,180,unemployed,graduate,single,0
+25,35175,670,53567,84,unemployed,graduate,married,0
+29,66429,759,281926,84,employed,graduate,single,1
+39,41833,702,191174,120,employed,graduate,married,1
+38,33510,683,42173,120,employed,graduate,married,1
+28,155060,691,572154,120,self-employed,not graduate,married,0
+30,92356,817,237481,24,employed,graduate,single,1
+27,64393,692,298482,180,unemployed,graduate,single,1
+42,44537,641,119353,36,self-employed,graduate,single,1
+22,46379,536,102262,360,self-employed,graduate,married,0
+27,117153,572,213867,60,employed,not graduate,married,1
+22,63151,644,288366,24,unemployed,graduate,married,0
+42,15000,671,22767,60,employed,not graduate,single,1
+22,181764,638,600000,84,employed,graduate,married,0
+38,59369,706,81563,60,employed,graduate,married,0
+54,64323,637,218394,180,unemployed,graduate,single,0
+54,93278,611,235974,120,employed,graduate,married,1
+22,68370,725,66369,36,self-employed,not graduate,single,0
+40,78704,782,83953,84,employed,graduate,married,1
+28,43832,596,77441,120,unemployed,graduate,single,0
+26,29292,698,115701,180,employed,not graduate,married,1
+36,62324,537,235599,60,employed,graduate,married,1
+50,110836,569,157724,240,unemployed,not graduate,married,0
+43,39186,635,103565,12,employed,not graduate,married,0
+30,37646,765,35253,120,employed,not graduate,single,0
+45,99758,621,371275,120,employed,not graduate,married,0
+22,43104,618,175427,60,employed,not graduate,married,0
+30,44122,682,199466,12,employed,graduate,single,0
+29,44955,682,201661,120,employed,not graduate,married,0
+38,52444,621,105963,60,employed,graduate,single,1
+35,24665,828,40583,36,unemployed,not graduate,single,1
+36,41370,660,187598,36,employed,not graduate,married,0
+36,60790,688,70335,120,employed,graduate,single,1
+38,60573,649,46462,36,employed,not graduate,married,0
+43,96664,712,185023,60,employed,not graduate,married,1
+39,135902,772,532919,360,self-employed,graduate,married,1
+35,115409,804,418230,120,unemployed,graduate,single,0
+42,85590,622,422964,84,unemployed,not graduate,single,0
+46,50293,762,106515,84,employed,not graduate,married,0
+32,39674,721,69084,36,employed,graduate,single,1
+37,54662,753,120362,60,employed,graduate,married,1
+49,72605,673,291883,24,employed,not graduate,single,0
+26,81713,665,119656,24,employed,graduate,single,0
+56,73979,750,352500,24,self-employed,graduate,single,1
+24,50991,751,143104,84,employed,graduate,single,1
+34,80292,797,323107,36,employed,graduate,single,1
+28,101766,694,429725,24,employed,graduate,married,0
+59,84126,671,223326,180,employed,not graduate,single,1
+32,53316,495,204529,24,employed,graduate,single,0
+32,35706,559,76450,120,employed,not graduate,single,1
+34,35285,650,146403,60,self-employed,graduate,married,0
+38,38537,597,162146,84,employed,graduate,single,0
+34,61607,741,187773,12,employed,graduate,married,1
+36,70256,581,104095,12,employed,graduate,married,1
+22,26708,642,129961,180,self-employed,graduate,married,0
+38,42108,645,200493,60,employed,graduate,married,0
+38,61184,770,201245,24,self-employed,graduate,single,0
+48,34549,634,170238,60,unemployed,graduate,married,0
+51,67302,713,185927,84,employed,not graduate,single,1
+36,46457,694,101725,24,self-employed,graduate,single,0
+46,37732,747,97056,84,employed,not graduate,married,1
+26,55636,743,39311,84,unemployed,not graduate,single,0
+45,65916,677,195839,84,employed,graduate,married,0
+32,35444,552,123984,180,unemployed,graduate,single,0
+26,47987,662,47643,60,employed,graduate,single,1
+36,68448,678,112952,180,employed,graduate,married,1
+52,37010,701,138614,60,employed,graduate,single,0
+39,23650,624,96282,60,self-employed,graduate,married,0
+52,25127,765,124036,120,employed,graduate,married,0
+30,43957,681,72067,84,employed,graduate,single,0
+48,28023,610,120119,12,self-employed,not graduate,married,0
+31,45530,645,58026,360,unemployed,not graduate,single,0
+40,124551,824,135630,240,employed,not graduate,married,1
+40,27192,729,102824,36,employed,graduate,married,0
+44,47037,758,117894,84,employed,graduate,single,1
+40,157338,601,600000,120,self-employed,graduate,married,1
+30,66440,628,117701,240,employed,not graduate,single,0
+46,45077,628,65784,84,unemployed,graduate,married,0
+55,50089,693,148744,12,employed,graduate,single,0
+32,67149,666,68417,120,employed,graduate,single,0
+22,126485,643,221901,24,employed,not graduate,married,0
+42,41546,652,51852,120,employed,graduate,married,0
+34,37093,620,71968,84,self-employed,graduate,married,0
+36,27189,666,107253,84,employed,graduate,single,1
+43,57042,763,59514,36,employed,graduate,married,1
+33,26826,566,87275,60,unemployed,graduate,married,0
+35,42963,705,134536,84,unemployed,graduate,single,0
+36,34394,783,100485,60,unemployed,graduate,married,0
+52,92694,666,248337,36,employed,not graduate,married,1
+38,42015,640,146521,36,employed,graduate,married,0
+25,66069,749,286286,180,unemployed,not graduate,married,0
+26,24293,606,29860,60,employed,graduate,single,0
+39,57858,678,240897,120,employed,not graduate,single,0
+26,29685,602,23054,84,self-employed,graduate,single,0
+22,43790,539,116900,180,employed,not graduate,single,0
+44,163668,668,458531,84,employed,graduate,married,0
+44,86343,585,119942,24,unemployed,not graduate,married,0
+34,50807,679,45905,36,self-employed,graduate,single,0
+40,250000,763,209274,12,employed,not graduate,single,0
+39,34283,819,22885,180,employed,not graduate,single,1
+44,97013,687,298913,120,employed,graduate,married,0
+44,25176,756,30202,120,employed,graduate,single,1
+22,47955,709,198493,120,self-employed,graduate,single,0
+35,27614,651,125513,180,self-employed,graduate,single,0
+43,61613,535,111879,360,employed,graduate,single,0
+33,55713,801,69089,120,employed,graduate,married,1
+38,46451,601,108846,36,unemployed,graduate,married,0
+45,93529,783,417800,24,employed,graduate,married,1
+38,40800,720,93806,84,employed,not graduate,married,1
+53,63794,606,62997,120,employed,graduate,single,1
+49,81656,703,402646,84,self-employed,not graduate,married,0
+36,25806,839,70928,60,employed,graduate,married,1
+36,37264,795,76043,120,self-employed,graduate,married,1
+22,55655,641,251632,60,employed,graduate,single,1
+34,74241,626,346951,36,self-employed,not graduate,married,0
+24,110262,687,301634,180,employed,graduate,married,1
+40,48633,667,91440,84,employed,not graduate,single,0
+39,46247,769,123565,36,employed,graduate,married,1
+44,35020,735,52066,60,employed,graduate,married,1
+51,63894,553,169451,84,employed,graduate,married,0
+37,46697,714,71560,60,employed,graduate,single,1
+60,47239,666,155884,36,employed,graduate,single,0
+40,51691,682,202602,84,employed,graduate,single,0
+24,71382,698,347089,120,unemployed,graduate,married,1
+32,40869,769,175392,12,employed,graduate,single,1
+34,36824,753,32685,84,self-employed,graduate,single,0
+43,67229,623,97606,84,unemployed,not graduate,married,1
+28,15000,675,43389,60,employed,graduate,married,1
+35,40061,646,66467,60,self-employed,graduate,married,0
+36,30465,553,17201,60,unemployed,not graduate,single,0
+33,98876,671,385276,60,self-employed,graduate,married,1
+46,43457,818,91693,180,employed,graduate,married,0
+44,40930,551,32639,60,employed,not graduate,single,1
+49,52875,678,147508,360,employed,not graduate,single,0
+34,40227,675,197009,60,employed,not graduate,single,0
+50,44297,701,157406,120,unemployed,graduate,single,0
+24,56871,607,69066,84,unemployed,not graduate,married,0
+24,43869,573,123461,120,employed,graduate,single,0
+25,43712,576,199228,180,self-employed,not graduate,married,0
+38,32693,779,24326,84,employed,not graduate,married,0
+50,30427,606,102554,60,unemployed,not graduate,single,0
+31,55844,642,209176,240,employed,graduate,married,0
+33,63152,837,231644,240,unemployed,graduate,married,0
+35,26527,624,31189,360,self-employed,not graduate,single,0
+43,79218,705,363036,36,employed,graduate,married,0
+33,79381,759,154810,12,employed,graduate,married,1
+32,88198,756,64634,60,self-employed,not graduate,single,1
+24,62940,580,55040,120,employed,graduate,single,0
+32,74499,626,190650,24,employed,graduate,single,0
+49,161540,702,109834,60,unemployed,graduate,married,1
+38,46594,824,186748,84,employed,graduate,single,1
+30,32117,622,141192,36,employed,graduate,single,0
+50,25158,642,14092,120,employed,graduate,married,0
+32,130331,711,540229,36,employed,not graduate,married,0
+52,131188,726,600000,180,unemployed,not graduate,married,1
+52,34122,731,21724,60,employed,graduate,married,1
+38,37659,616,141686,84,employed,graduate,married,0
+23,46074,640,230182,84,employed,not graduate,single,1
+60,99920,696,408376,36,unemployed,not graduate,single,0
+41,28462,774,78956,60,employed,not graduate,married,1
+34,20265,662,90821,180,unemployed,graduate,single,0
+47,160132,678,590197,84,self-employed,not graduate,married,0
+45,63334,603,115016,24,self-employed,graduate,married,1
+51,67996,819,102635,120,unemployed,graduate,single,1
+31,48895,691,137221,36,self-employed,not graduate,married,0
+41,68383,760,148969,60,unemployed,graduate,single,1
+26,25409,682,50376,60,employed,graduate,married,0
+44,35580,686,46277,60,self-employed,graduate,married,1
+37,57101,567,245750,12,employed,graduate,married,0
+40,17405,518,63920,36,employed,graduate,married,0
+36,46571,773,92720,24,unemployed,not graduate,single,1
+35,45157,685,70873,60,unemployed,graduate,single,0
+29,46567,695,50134,84,self-employed,graduate,married,0
+45,41128,586,41387,120,employed,not graduate,married,0
+52,32927,612,109141,24,employed,graduate,single,0
+32,21785,759,21560,24,employed,not graduate,single,0
+43,58242,810,280782,120,employed,graduate,married,1
+42,46627,633,81882,84,employed,graduate,married,0
+38,27237,730,16781,180,employed,graduate,married,1
+22,55897,694,243095,36,employed,not graduate,married,0
+24,46747,670,100699,24,self-employed,graduate,married,1
+30,43022,818,87908,60,employed,not graduate,married,1
+22,18426,646,19048,84,unemployed,graduate,married,0
+52,76220,773,264628,60,self-employed,graduate,married,1
+41,29245,708,61840,24,employed,graduate,married,1
+37,55917,678,235045,24,employed,graduate,single,1
+22,36165,782,120710,120,employed,graduate,single,1
+22,44606,701,198925,36,unemployed,graduate,married,0
+37,96388,672,318227,120,employed,graduate,married,0
+57,70672,783,283165,36,employed,graduate,married,1
+31,95322,773,346440,60,unemployed,graduate,single,0
+46,63907,770,164986,36,unemployed,graduate,single,1
+33,66043,388,237690,360,employed,graduate,married,0
+38,22235,713,77517,12,employed,graduate,single,0
+50,46223,695,24505,24,employed,graduate,single,0
+34,48414,677,176414,180,employed,graduate,single,0
+31,99890,725,167787,24,employed,graduate,married,1
+52,42061,699,123583,36,employed,not graduate,married,0
+38,61847,730,61908,36,unemployed,graduate,single,0
+48,60650,659,36608,120,employed,graduate,married,1
+31,96648,792,54899,60,self-employed,not graduate,single,1
+52,50671,738,61406,180,employed,graduate,single,1
+40,81952,720,48312,120,self-employed,graduate,married,0
+42,23099,717,25311,84,self-employed,not graduate,married,0
+39,24172,766,72909,36,unemployed,not graduate,married,1
+32,17297,756,39804,120,unemployed,not graduate,married,1
+37,80257,671,394332,180,employed,graduate,single,1
+33,75874,754,314051,180,employed,graduate,single,0
+47,84830,693,98444,24,employed,not graduate,married,0
+35,38612,823,91724,120,employed,not graduate,single,1
+23,40873,762,99704,120,unemployed,graduate,married,0
+22,50994,633,108593,240,employed,graduate,single,1
+22,111507,850,304431,36,self-employed,graduate,married,1
+44,126363,522,444094,120,employed,graduate,single,0
+26,80571,727,272652,120,employed,not graduate,single,1
+41,63927,627,134690,180,employed,graduate,married,0
+39,105629,821,387944,120,self-employed,graduate,single,0
+37,47671,698,85935,180,self-employed,graduate,single,1
+42,44557,620,189795,60,employed,graduate,married,0
+39,50791,660,245811,36,employed,graduate,single,0
+22,33211,626,60653,60,self-employed,graduate,single,0
+34,49637,657,200091,180,employed,graduate,single,0
+42,30986,655,128914,24,unemployed,not graduate,married,1
+54,90445,623,244964,84,employed,graduate,single,0
+54,71100,700,63624,360,employed,graduate,single,1
+24,110722,709,447075,180,employed,graduate,single,1
+34,23989,605,55981,120,employed,graduate,married,1
+22,140203,555,201376,120,employed,graduate,married,0
+53,24680,703,81935,24,employed,graduate,single,0
+48,29757,719,73387,60,unemployed,graduate,married,0
+41,39719,734,35511,84,employed,graduate,married,1
+39,104178,721,513236,120,employed,not graduate,married,0
+51,60644,797,97089,36,employed,graduate,single,1
+50,47958,754,134250,24,employed,graduate,married,1
+49,36449,850,127673,120,employed,graduate,single,1
+42,27228,850,27715,60,employed,graduate,single,1
+34,95445,548,365300,180,self-employed,graduate,single,0
+45,80766,515,276001,60,employed,graduate,single,0
+46,106534,679,289973,180,unemployed,graduate,married,1
+36,66065,717,190101,84,employed,graduate,single,1
+34,15000,674,71948,120,unemployed,not graduate,married,0
+49,29077,732,133726,120,employed,not graduate,single,0
+54,68352,659,68620,36,employed,not graduate,married,1
+30,45032,627,97241,60,self-employed,graduate,single,1
+35,40969,639,115756,180,self-employed,graduate,single,0
+41,31206,664,144792,36,self-employed,graduate,married,0
+42,87011,743,363230,120,employed,graduate,single,0
+32,68056,643,152389,24,self-employed,graduate,married,1
+56,69605,658,312383,120,unemployed,graduate,married,1
+42,39466,722,86892,36,self-employed,graduate,married,1
+43,59168,665,101790,84,employed,graduate,married,1
+55,27753,763,90045,84,self-employed,graduate,single,0
+33,50771,611,106698,36,self-employed,not graduate,single,0
+37,15306,594,50522,60,unemployed,graduate,married,0
+25,24734,702,57966,180,employed,not graduate,single,1
+36,46112,710,188181,120,employed,graduate,single,0
+23,177647,615,600000,360,self-employed,graduate,single,0
+45,22018,780,37791,120,employed,graduate,married,1
+42,29091,824,81310,84,self-employed,graduate,single,0
+35,60378,632,227018,84,employed,graduate,married,0
+36,131230,791,159226,240,employed,graduate,single,1
+45,59939,501,244645,84,self-employed,graduate,single,0
+26,76962,760,240381,60,employed,graduate,single,0
+40,45761,615,53715,180,employed,graduate,married,0
+44,41969,753,184958,240,self-employed,not graduate,married,0
+22,56448,607,136612,60,self-employed,graduate,single,0
+44,38982,674,50473,24,unemployed,graduate,married,1
+22,77818,619,107333,84,employed,graduate,married,1
+36,24266,663,97907,120,employed,graduate,single,0
+26,84541,817,398249,60,unemployed,graduate,single,1
+52,55251,671,121669,120,employed,graduate,married,1
+26,48661,838,41591,84,employed,not graduate,married,1
+22,23825,651,22721,60,employed,graduate,single,0
+39,33193,791,114354,84,employed,graduate,married,1
+33,98649,558,213908,60,unemployed,graduate,married,0
+22,48810,658,118002,120,self-employed,not graduate,married,0
+43,62267,639,125574,12,self-employed,not graduate,married,0
+22,34899,795,90560,180,employed,not graduate,single,0
+27,53395,693,181327,60,employed,not graduate,married,1
+32,27280,523,80070,360,employed,not graduate,married,0
+46,56950,581,70565,120,employed,graduate,married,0
+50,65206,604,176760,36,employed,not graduate,married,0
+49,63596,750,163617,360,employed,graduate,married,1
+36,34482,740,101922,60,employed,graduate,single,1
+22,45659,657,45568,84,employed,graduate,single,0
+41,70869,638,84395,240,self-employed,graduate,married,0
+52,48741,733,140671,240,employed,graduate,married,1
+50,46926,595,81625,120,employed,graduate,married,0
+42,140327,714,467379,360,self-employed,graduate,married,0
+26,33674,707,73321,60,self-employed,not graduate,single,0
+32,92986,659,138856,36,self-employed,graduate,married,0
+57,30414,709,105043,12,employed,not graduate,single,1
+23,75161,687,170809,60,self-employed,graduate,single,1
+26,77193,717,93346,84,employed,not graduate,married,0
+47,41974,579,173757,60,employed,graduate,single,0
+33,29473,726,72000,84,employed,not graduate,married,1
+26,20227,756,93404,12,employed,graduate,married,0
+53,39832,704,54581,60,employed,graduate,single,0
+42,70481,725,313187,120,employed,graduate,married,0
+34,31608,671,131855,24,self-employed,graduate,single,0
+26,56867,746,55025,120,employed,graduate,single,1
+58,25894,684,74900,120,employed,not graduate,married,0
+37,48197,593,165873,84,employed,not graduate,single,0
+51,30530,741,83336,180,employed,not graduate,married,1
+46,52104,557,117556,360,employed,graduate,single,0
+32,42169,701,200188,12,employed,graduate,married,0
+32,29876,651,109157,120,employed,not graduate,married,1
+52,38970,646,188864,36,self-employed,not graduate,married,1
+52,33959,692,146296,60,unemployed,graduate,single,1
+22,28086,626,117317,84,employed,not graduate,married,0
+43,93094,718,350531,120,self-employed,graduate,single,0
+36,45247,684,154172,180,unemployed,not graduate,married,0
+27,18013,633,80894,120,unemployed,not graduate,married,1
+40,39670,780,129337,120,self-employed,not graduate,married,0
+24,85592,695,71794,84,unemployed,graduate,married,0
+33,37023,727,115568,24,unemployed,graduate,single,0
+30,114562,786,110295,12,self-employed,graduate,married,1
+33,35301,785,168451,84,employed,not graduate,single,0
+37,69682,723,237616,120,employed,graduate,single,0
+27,90973,657,272956,24,employed,not graduate,married,0
+53,67852,572,94327,60,employed,not graduate,single,0
+42,27248,695,76865,36,employed,graduate,single,1
+55,33818,762,69035,84,employed,graduate,single,0
+36,97249,706,344187,60,employed,graduate,married,1
+32,36231,421,116658,36,employed,graduate,single,0
+55,88241,745,242387,12,self-employed,graduate,single,0
+32,43689,749,71533,60,employed,graduate,married,0
+36,58146,657,166637,84,employed,graduate,single,0
+45,27090,754,69828,240,self-employed,graduate,married,1
+25,39969,727,173093,36,self-employed,graduate,single,0
+45,34973,628,158235,84,unemployed,graduate,single,0
+43,60645,775,237523,84,unemployed,graduate,single,0
+50,56760,584,110022,84,unemployed,graduate,single,0
+46,68276,675,45840,60,employed,graduate,single,1
+50,42393,668,197721,24,employed,not graduate,single,0
+36,34026,618,168906,240,employed,graduate,married,0
+29,59359,702,63608,360,self-employed,graduate,married,1
+59,32377,778,116080,60,unemployed,not graduate,married,1
+22,92893,773,224165,84,employed,graduate,married,0
+23,51161,734,59773,12,employed,graduate,single,1
+43,46024,552,229726,12,employed,graduate,single,0
+54,68260,579,320789,24,employed,graduate,married,0
+39,52146,692,256649,120,employed,graduate,married,1
+47,23646,677,27134,36,employed,not graduate,single,1
+22,31865,642,86470,36,unemployed,not graduate,married,0
+33,91936,822,416560,12,employed,graduate,single,1
+22,56496,687,199894,12,self-employed,graduate,single,1
+45,23370,720,57389,60,self-employed,graduate,married,1
+22,64605,754,182517,84,employed,graduate,married,0
+25,40960,684,27595,84,employed,graduate,married,1
+43,34987,850,113771,60,self-employed,not graduate,married,1
+48,30563,609,133521,60,employed,not graduate,married,0
+36,89318,634,45781,120,unemployed,graduate,married,0
+43,20277,609,24734,36,employed,not graduate,married,0
+43,35640,797,100895,36,self-employed,graduate,married,0
+35,57530,740,173990,180,self-employed,graduate,married,0
+27,119274,639,243925,120,employed,not graduate,single,1
+43,71462,615,44714,60,employed,graduate,married,0
+44,35489,783,136497,36,unemployed,not graduate,single,0
+46,116387,707,185423,24,employed,not graduate,married,0
+41,27513,785,93560,12,employed,not graduate,married,1
+26,61862,675,186585,180,employed,graduate,married,0
+44,69140,718,168616,84,employed,graduate,single,0
+37,34872,702,110066,12,self-employed,not graduate,married,0
+33,76787,633,278558,36,self-employed,not graduate,married,0
+35,41900,669,128846,36,employed,graduate,married,1
+31,76693,591,230758,36,self-employed,not graduate,single,0
+46,21594,717,53171,84,employed,graduate,married,0
+23,64054,737,155981,60,employed,graduate,married,1
+28,44088,754,119449,180,employed,not graduate,single,1
+34,96264,729,243966,120,unemployed,graduate,married,0
+54,52998,670,131202,240,employed,graduate,married,0
+48,101175,796,146366,180,employed,not graduate,single,0
+22,69829,746,262680,240,employed,not graduate,married,1
+51,50830,784,55825,360,self-employed,not graduate,married,1
+51,80324,788,368622,60,employed,graduate,married,0
+26,80581,670,266868,36,employed,not graduate,married,1
+22,68593,709,49390,36,self-employed,graduate,single,1
+37,17220,738,59675,84,employed,graduate,single,1
+49,33147,593,70497,120,employed,graduate,single,0
+53,108234,595,506961,24,employed,not graduate,married,0
+29,28912,582,136243,180,employed,not graduate,single,1
+55,84223,671,362721,120,employed,not graduate,single,0
+22,77128,655,235650,84,unemployed,graduate,married,0
+34,37689,572,174737,60,self-employed,graduate,single,0
+33,19977,691,68403,36,self-employed,graduate,single,0
+49,40763,672,180909,84,unemployed,graduate,single,1
+50,153124,768,186847,36,employed,graduate,married,0
+47,35184,830,160749,84,employed,graduate,married,1
+24,36419,714,126634,60,unemployed,not graduate,single,0
+46,32899,627,61347,36,employed,not graduate,single,1
+43,99448,728,496261,60,self-employed,not graduate,married,0
+22,47980,680,172295,84,self-employed,graduate,married,1
+22,39618,661,181762,60,employed,graduate,single,0
+48,109835,615,57678,360,employed,graduate,married,1
+36,72384,645,216104,12,employed,graduate,married,1
+25,34212,666,126803,240,employed,graduate,single,1
+35,29384,740,16508,12,employed,graduate,married,1
+41,96672,718,380067,36,employed,graduate,married,0
+37,54633,816,187474,360,self-employed,not graduate,married,1
+22,24970,730,43358,120,unemployed,graduate,single,1
+56,22213,711,79972,84,self-employed,graduate,married,0
+48,31007,657,33768,120,employed,graduate,single,0
+34,29151,602,122672,60,employed,graduate,single,1
+35,19476,637,85655,120,employed,graduate,single,0
+41,31264,627,83932,36,employed,graduate,married,0
+26,34216,487,95239,120,unemployed,graduate,married,0
+41,42987,604,99267,240,employed,graduate,married,0
+24,126305,800,259430,180,employed,not graduate,single,1
+37,47409,707,209929,120,self-employed,graduate,single,0
+26,49822,651,93263,120,employed,graduate,single,0
+26,69886,709,161634,84,employed,graduate,married,0
+54,48114,533,88992,60,employed,graduate,married,0
+38,66176,701,228651,180,self-employed,graduate,single,0
+40,62336,775,259566,84,self-employed,not graduate,married,0
+22,57600,670,71395,60,employed,graduate,single,0
+32,216043,547,355680,120,unemployed,graduate,married,1
+42,85439,648,82746,24,unemployed,graduate,single,1
+39,31544,775,38509,180,self-employed,graduate,single,1
+22,65193,699,151962,180,employed,graduate,married,1
+40,36465,573,145547,36,employed,graduate,married,0
+41,67719,850,198909,12,unemployed,graduate,single,0
+50,27239,585,20149,120,employed,not graduate,married,1
+31,31135,661,103146,36,self-employed,not graduate,married,0
+22,64341,602,262438,360,self-employed,not graduate,married,0
+28,89217,602,202576,12,employed,graduate,married,0
+27,69655,646,111626,36,self-employed,not graduate,single,0
+45,83038,727,326980,12,unemployed,graduate,married,1
+22,65310,776,39680,120,self-employed,graduate,married,1
+33,59056,651,246272,84,employed,not graduate,single,0
+52,42114,604,173474,180,unemployed,not graduate,married,0
+38,81348,715,365735,360,employed,not graduate,married,0
+46,90439,718,81635,84,self-employed,not graduate,single,1
+22,52493,698,51701,36,self-employed,graduate,single,1
+22,51099,700,226235,24,self-employed,not graduate,single,0
+52,120054,671,316784,180,employed,graduate,single,1
+39,53625,687,121488,36,employed,not graduate,married,0
+39,56265,666,173286,180,employed,not graduate,married,0
+26,69017,760,52703,180,employed,graduate,single,1
+39,51590,847,175236,84,employed,graduate,single,1
+26,35948,693,170856,84,employed,graduate,single,0
+49,65446,679,231727,360,employed,graduate,married,0
+65,53136,699,137643,120,self-employed,graduate,married,1
+42,136097,630,600000,120,unemployed,not graduate,married,0
+31,80356,737,289146,60,employed,graduate,single,1
+22,40225,713,30423,60,self-employed,not graduate,single,0
+22,78005,648,274203,60,self-employed,graduate,married,0
+53,63191,747,48570,240,employed,graduate,married,1
+27,104267,681,196286,84,employed,graduate,married,0
+34,41679,607,136314,120,self-employed,not graduate,married,0
+44,59536,706,87534,12,unemployed,graduate,single,0
+52,51557,697,34638,180,self-employed,graduate,single,1
+36,55783,752,183012,60,unemployed,graduate,married,0
+33,34800,742,62165,120,unemployed,not graduate,single,0
+38,72254,671,209416,12,employed,graduate,single,1
+31,66768,644,111846,180,self-employed,graduate,married,1
+32,103013,680,369706,120,employed,not graduate,married,0
+42,53905,707,244225,60,unemployed,not graduate,married,0
+39,44094,716,39223,60,employed,graduate,married,1
+59,80390,702,324649,60,employed,graduate,married,0
+42,36420,673,43792,60,unemployed,graduate,single,1
+49,93198,754,184750,24,employed,graduate,married,0
+27,93099,629,196266,60,self-employed,not graduate,married,0
+43,101583,850,145100,60,employed,graduate,single,1
+30,65402,737,54843,60,unemployed,graduate,married,0
+41,42478,595,168135,120,unemployed,graduate,single,0
+44,57216,693,232944,60,employed,graduate,single,1
+38,65515,737,326641,24,self-employed,graduate,single,0
+62,40942,653,192661,180,employed,not graduate,single,0
+52,105509,567,259118,60,self-employed,graduate,single,0
+49,72405,602,79663,120,self-employed,not graduate,single,1
+45,34678,720,19008,240,self-employed,not graduate,married,1
+55,138889,548,401643,120,employed,graduate,married,0
+23,56879,571,248706,84,employed,graduate,married,0
+51,31349,720,53467,84,self-employed,graduate,married,1
+28,35770,663,49907,180,employed,graduate,married,1
+32,113992,627,282163,180,employed,graduate,married,1
+43,134927,642,600000,36,employed,not graduate,married,0
+50,89746,569,227284,84,employed,graduate,married,0
+26,104783,716,393167,180,unemployed,graduate,married,1
+32,99539,619,256946,180,employed,graduate,single,0
+38,71571,639,155904,24,employed,graduate,single,0
+36,63864,706,158644,60,unemployed,not graduate,single,0
+46,70964,660,280861,84,employed,graduate,married,0
+65,78276,627,304871,36,self-employed,not graduate,single,0
+42,37391,530,91342,120,employed,not graduate,single,1
+30,78118,707,133134,60,unemployed,graduate,married,0
+25,112342,685,126505,36,self-employed,graduate,single,0
+34,48864,641,24733,60,unemployed,graduate,married,1
+28,46322,602,46769,180,employed,not graduate,single,0
+42,68752,680,85317,180,employed,graduate,single,1
+42,39150,716,141124,180,self-employed,not graduate,married,1
+33,28045,687,117245,240,employed,not graduate,single,0
+57,96168,802,367001,360,employed,not graduate,married,0
+30,43240,732,162346,60,employed,graduate,married,1
+36,54678,671,271992,24,unemployed,graduate,married,1
+44,39932,735,192939,180,self-employed,not graduate,married,0
+46,102577,683,175387,84,self-employed,graduate,married,1
+50,82999,683,95693,60,self-employed,not graduate,single,0
+42,48032,777,57150,360,employed,graduate,married,1
+48,30032,612,136051,60,employed,graduate,married,0
+31,45548,681,43751,240,employed,not graduate,single,0
+47,72047,769,146302,84,self-employed,graduate,married,0
+47,59534,703,171848,12,employed,graduate,married,1
+53,57213,652,186544,180,unemployed,graduate,single,0
+22,60225,552,191563,120,self-employed,graduate,single,0
+28,79173,509,319766,84,employed,not graduate,married,1
+46,53054,835,163014,84,employed,graduate,married,1
+22,67846,703,293753,36,employed,graduate,single,1
+42,33075,636,29133,36,unemployed,graduate,single,0
+48,194254,706,600000,12,unemployed,not graduate,married,0
+32,47007,608,148307,36,unemployed,graduate,married,0
+33,59981,655,90163,60,employed,not graduate,married,0
+27,71914,609,352367,84,employed,not graduate,single,0
+32,44117,574,208620,24,employed,graduate,single,1
+33,54388,522,234182,84,employed,not graduate,single,0
+31,54059,560,248789,36,employed,not graduate,married,0
+30,34302,756,76138,36,employed,graduate,single,1
+35,67460,605,102884,240,unemployed,graduate,single,0
+35,23751,720,31424,360,employed,not graduate,married,0
+56,130138,751,576761,180,employed,not graduate,single,1
+34,80538,681,339857,24,self-employed,not graduate,married,0
+41,74575,657,366478,120,employed,not graduate,married,0
+32,22735,689,98150,36,self-employed,graduate,single,1
+32,36451,648,121952,84,self-employed,not graduate,married,1
+22,108518,770,123739,180,unemployed,not graduate,single,0
+22,250000,820,310453,60,self-employed,graduate,married,1
+25,98454,788,259096,240,employed,graduate,married,1
+39,90986,518,359856,120,self-employed,graduate,married,0
+48,70437,647,90140,60,employed,not graduate,married,0
+22,35463,680,163832,24,employed,graduate,married,1
+32,89106,714,318737,180,employed,not graduate,single,0
+24,31238,550,59520,60,employed,graduate,married,1
+35,29575,549,132671,24,self-employed,graduate,married,1
+48,28659,778,91532,24,employed,graduate,single,1
+33,88244,638,335257,360,employed,graduate,married,1
+37,52643,568,117630,36,employed,not graduate,single,0
+52,56978,597,129395,360,self-employed,graduate,married,0
+42,53760,709,29932,120,employed,not graduate,married,1
+30,30857,618,90119,60,self-employed,graduate,single,1
+39,38740,698,151999,60,unemployed,not graduate,single,0
+29,39727,606,193061,120,employed,graduate,single,1
+42,26832,549,121147,60,self-employed,graduate,married,0
+43,42103,786,37533,24,employed,graduate,married,1
+24,31550,709,154984,36,employed,graduate,single,0
+39,72318,654,84804,180,self-employed,graduate,single,0
+36,75394,640,51645,120,unemployed,not graduate,single,1
+43,28372,789,109804,84,employed,graduate,single,1
+46,46708,724,213758,36,employed,graduate,single,1
+42,137040,766,600000,60,employed,graduate,married,1
+34,33177,636,139754,120,employed,graduate,single,0
+47,67058,683,95361,24,self-employed,not graduate,married,0
+29,57111,710,68134,360,self-employed,graduate,married,0
+24,93568,638,71613,180,self-employed,not graduate,single,0
+22,62801,672,195867,60,employed,not graduate,married,1
+37,43667,636,117573,180,self-employed,graduate,married,1
+29,56015,709,55554,120,self-employed,graduate,single,1
+41,56425,580,146237,120,self-employed,graduate,single,1
+22,51748,722,157984,24,employed,graduate,married,1
+31,28013,703,105141,240,employed,graduate,single,1
+42,100865,664,238433,60,employed,not graduate,married,1
+27,92338,713,178451,180,employed,graduate,single,1
+42,32141,652,112350,36,employed,graduate,married,0
+32,46613,629,166828,60,employed,not graduate,married,1
+37,48409,720,83114,360,self-employed,graduate,married,0
+43,30386,724,17903,60,employed,not graduate,married,1
+47,21302,641,101303,24,self-employed,graduate,married,0
+38,38742,635,151046,180,employed,graduate,married,0
+29,45333,666,63691,36,self-employed,not graduate,single,0
+33,26354,638,80260,180,employed,not graduate,married,0
+44,59188,794,188055,240,employed,not graduate,married,1
+27,96899,703,103386,24,self-employed,graduate,single,1
+36,82541,681,112458,84,unemployed,not graduate,single,0
+34,50851,610,244348,360,employed,graduate,single,1
+36,21585,735,60136,240,employed,graduate,married,0
+27,77485,634,105495,84,self-employed,graduate,married,0
+22,58290,631,238352,120,self-employed,graduate,single,0
+43,66981,737,175328,84,employed,graduate,single,0
+47,142636,709,481090,36,employed,graduate,married,0
+22,35867,492,65950,120,employed,not graduate,single,0
+41,15000,668,11408,60,unemployed,not graduate,single,0
+48,31993,689,39743,60,employed,not graduate,single,0
+43,69080,654,337018,60,employed,graduate,married,0
+33,54910,692,181540,180,unemployed,not graduate,single,0
+28,29501,544,125080,36,employed,graduate,married,0
+38,26639,467,15899,36,employed,graduate,single,0
+40,45374,606,178981,12,employed,not graduate,married,1
+38,29055,701,77933,36,employed,graduate,married,1
+36,70285,438,245567,360,employed,graduate,married,0
+27,44103,616,93142,60,employed,graduate,single,0
+42,39594,535,130419,36,self-employed,graduate,single,1
+42,37081,661,24484,360,self-employed,not graduate,single,1
+40,61793,826,43573,12,employed,graduate,single,0
+39,55342,663,226612,60,employed,graduate,single,0
+54,59932,671,63533,180,employed,graduate,single,0
+31,59282,742,33371,120,unemployed,graduate,married,1
+50,52255,681,240689,36,employed,not graduate,single,0
+30,32319,663,54777,120,self-employed,not graduate,married,0
+49,37601,749,117342,84,employed,not graduate,married,0
+50,44474,715,190131,120,self-employed,not graduate,married,0
+35,152146,701,586763,36,employed,graduate,married,0
+54,27600,669,19591,180,self-employed,not graduate,single,0
+42,43936,654,132874,84,employed,graduate,single,0
+29,56904,748,167189,120,unemployed,graduate,married,1
+34,46552,654,96612,240,employed,not graduate,single,0
+49,92687,772,360648,180,self-employed,graduate,married,0
+47,46432,601,224639,120,self-employed,not graduate,married,0
+27,48181,787,56002,36,unemployed,not graduate,married,0
+36,81414,715,93911,24,employed,not graduate,married,1
+40,133967,607,509920,84,employed,graduate,married,0
+32,109507,718,278681,12,employed,graduate,married,1
+61,50598,631,206363,120,employed,not graduate,married,0
+40,52851,682,59977,120,employed,graduate,married,1
+37,55456,643,37674,84,unemployed,graduate,single,1
+49,58308,670,212282,36,unemployed,not graduate,married,0
+34,35465,750,176480,180,employed,not graduate,married,1
+48,86534,718,80181,84,self-employed,not graduate,married,1
+22,60072,595,263687,84,unemployed,graduate,married,0
+33,52974,599,118333,84,unemployed,graduate,married,0
+48,28693,700,16514,24,employed,graduate,married,0
+53,55890,705,156218,120,employed,graduate,single,0
+30,21023,629,36892,24,self-employed,graduate,single,0
+29,40504,799,146637,84,employed,graduate,single,1
+43,40882,741,73392,36,employed,graduate,single,1
+31,62535,633,166821,36,unemployed,graduate,married,0
+35,138680,625,194504,36,unemployed,graduate,married,1
+46,72110,662,304769,12,unemployed,graduate,married,0
+32,111770,655,521344,180,self-employed,graduate,married,0
+22,74802,774,173167,180,employed,not graduate,married,0
+24,95085,753,239610,12,employed,graduate,married,0
+38,137113,682,600000,24,employed,not graduate,single,0
+22,37574,730,42816,120,employed,graduate,married,1
+35,36368,741,150519,12,employed,graduate,married,1
+24,75690,684,231062,60,self-employed,graduate,single,1
+54,54076,710,241357,24,employed,graduate,married,0
+59,60486,724,109838,84,self-employed,graduate,single,1
+27,47842,716,87680,360,employed,not graduate,single,0
+40,40209,621,79058,36,employed,not graduate,single,0
+28,121830,629,70032,360,employed,graduate,married,1
+34,31259,658,39527,180,employed,graduate,married,1
+56,76358,627,379929,360,unemployed,not graduate,single,0
+33,70411,569,114084,120,employed,graduate,single,1
+35,24599,730,14504,180,employed,graduate,single,0
+28,35760,705,62702,84,self-employed,not graduate,married,0
+49,38896,579,90929,180,employed,graduate,married,0
+22,71846,661,213026,24,employed,not graduate,married,0
+33,45093,666,36459,120,employed,graduate,married,0
+37,51906,693,210579,84,employed,graduate,married,0
+31,26138,598,110165,24,self-employed,graduate,single,0
+46,173330,578,252927,36,employed,not graduate,married,0
+50,56139,718,229770,36,employed,graduate,single,0
+23,69529,564,147847,60,employed,not graduate,single,1
+58,41344,662,99390,36,employed,not graduate,married,0
+23,39092,655,184269,36,employed,not graduate,married,0
+50,140975,670,600000,36,self-employed,graduate,single,0
+39,20777,698,45460,84,employed,graduate,married,1
+32,62275,799,167924,24,self-employed,graduate,married,1
+33,29562,560,52896,36,employed,graduate,single,1
+37,44245,745,124746,60,employed,not graduate,single,1
+40,39377,491,140520,60,employed,graduate,single,0
+28,33090,784,30343,12,self-employed,not graduate,single,0
+35,55144,526,255828,360,unemployed,graduate,married,0
+30,15002,850,56031,60,employed,graduate,single,1
+25,46270,650,43280,36,employed,graduate,single,1
+29,51784,776,228390,84,unemployed,not graduate,single,0
+26,27456,761,105611,180,employed,graduate,single,1
+33,115451,647,220404,60,employed,graduate,single,1
+42,40246,653,114558,36,employed,not graduate,single,0
+39,48110,617,210268,84,self-employed,graduate,married,0
+57,40291,739,195675,60,self-employed,graduate,single,1
+22,52011,648,91791,60,employed,graduate,married,0
+42,104200,618,357146,360,unemployed,graduate,single,1
+38,186559,720,600000,360,employed,graduate,single,0
+46,78654,612,389081,84,employed,graduate,single,0
+45,93339,655,76373,24,employed,graduate,married,1
+36,127798,688,353527,84,employed,graduate,married,0
+39,61355,631,271894,360,employed,graduate,married,0
+30,118791,643,61083,240,employed,graduate,married,1
+44,80515,795,198675,36,employed,graduate,married,0
+22,58220,664,182164,36,self-employed,graduate,single,0
+45,64548,653,185201,36,employed,graduate,married,0
+37,21791,666,82750,180,employed,graduate,single,0
+33,62696,714,49833,60,self-employed,graduate,married,1
+35,25037,602,101008,60,self-employed,not graduate,single,0
+36,24037,712,42648,60,self-employed,not graduate,single,0
+50,59661,699,251115,36,self-employed,graduate,single,1
+65,31037,545,74106,180,self-employed,graduate,single,0
+50,53984,814,37418,60,employed,graduate,single,0
+32,58059,789,280867,36,employed,not graduate,single,0
+44,59368,619,238212,120,self-employed,graduate,single,0
+44,34473,595,71192,84,employed,graduate,married,0
+28,84909,697,145629,120,employed,graduate,married,0
+25,51812,573,163225,180,employed,graduate,single,0
+37,67544,782,333858,24,employed,graduate,married,1
+46,29785,644,53784,12,employed,not graduate,married,0
+22,49554,801,236234,24,employed,not graduate,single,1
+30,93774,618,186304,120,self-employed,graduate,married,1
+43,87999,671,322819,240,unemployed,graduate,single,0
+38,36364,775,80648,60,employed,graduate,single,1
+52,41242,655,36405,120,unemployed,graduate,single,0
+23,33046,700,155740,120,employed,graduate,single,0
+61,39018,761,48291,360,unemployed,graduate,single,1
+22,26915,638,127876,60,unemployed,not graduate,single,0
+22,50559,585,48783,36,employed,not graduate,single,1
+37,74352,570,126492,120,self-employed,not graduate,married,0
+26,36587,723,169915,180,unemployed,not graduate,single,1
+37,51776,709,179322,120,unemployed,graduate,single,0
+37,48520,759,65631,180,unemployed,graduate,married,1
+36,91817,659,290547,60,employed,graduate,married,0
+29,39902,572,52341,120,employed,graduate,single,0
+42,40635,503,180215,36,self-employed,graduate,married,0
+34,35489,850,25702,60,self-employed,not graduate,single,0
+49,30676,719,88469,36,self-employed,graduate,married,0
+36,70586,690,55454,36,employed,graduate,married,1
+28,50637,700,183690,12,employed,graduate,single,0
+22,55681,572,262318,120,employed,not graduate,married,0
+36,102469,620,434447,180,self-employed,graduate,married,0
+25,105455,810,229130,60,employed,graduate,single,1
+24,23786,729,37250,60,self-employed,graduate,married,1
+43,74900,622,78242,12,self-employed,not graduate,married,0
+22,60646,587,268741,60,employed,not graduate,single,0
+52,43010,641,37203,36,employed,graduate,single,0
+39,63821,656,212506,84,employed,not graduate,single,0
+37,22852,833,49193,240,unemployed,graduate,married,0
+27,112568,665,560701,84,self-employed,graduate,married,0
+45,70085,590,195516,120,employed,graduate,single,1
+37,35150,675,104380,120,employed,graduate,single,1
+31,40428,699,187201,36,employed,not graduate,married,1
+39,23119,583,112436,60,employed,graduate,single,1
+22,46305,710,144766,24,unemployed,graduate,married,0
+22,42558,770,173756,60,self-employed,not graduate,single,1
+26,27929,690,93742,180,employed,not graduate,single,0
+41,79885,620,193585,60,unemployed,graduate,single,1
+37,102580,640,77747,60,employed,graduate,single,0
+48,53440,555,199323,36,unemployed,not graduate,married,0
+28,46498,669,169772,60,employed,graduate,single,1
+43,67338,703,69032,240,self-employed,not graduate,married,0
+36,53646,612,82363,60,unemployed,graduate,single,0
+28,31536,825,119665,120,employed,not graduate,single,0
+41,39091,739,45881,12,self-employed,graduate,married,1
+37,46713,545,168596,24,unemployed,graduate,married,0
+31,61334,547,228830,60,employed,graduate,married,0
+38,54429,606,113759,240,employed,graduate,married,0
+36,60185,797,100016,36,self-employed,not graduate,married,1
+36,25275,746,55066,120,employed,not graduate,single,1
+33,75554,801,159901,36,employed,graduate,married,1
+24,54268,680,175371,84,employed,graduate,single,0
+38,194143,664,600000,84,self-employed,graduate,single,1
+29,44630,586,195385,84,employed,graduate,single,1
+27,63686,706,40438,36,employed,graduate,married,1
+35,222929,665,600000,36,self-employed,not graduate,single,0
+45,59697,662,114250,180,employed,not graduate,single,0
+39,52375,801,223844,84,self-employed,graduate,single,0
+32,33075,670,27807,36,employed,graduate,single,1
+32,116323,779,346675,60,unemployed,graduate,single,0
+44,30346,560,90098,24,self-employed,graduate,married,1
+22,67074,850,132088,60,employed,graduate,single,1
+45,42754,652,208057,60,unemployed,graduate,married,0
+22,49282,733,48353,24,employed,graduate,single,1
+23,26583,744,29607,60,employed,graduate,married,1
+32,106039,642,360444,84,employed,not graduate,married,0
+59,47150,741,132696,240,self-employed,graduate,married,1
+54,29509,745,49873,120,employed,graduate,married,1
+45,101351,626,189447,84,employed,graduate,single,1
+41,42105,627,50804,120,employed,not graduate,married,1
+22,64042,683,282101,36,employed,graduate,single,0
+39,82512,671,252720,120,employed,graduate,married,0
+32,68666,784,109986,12,employed,graduate,single,1
+29,18064,732,41012,24,employed,graduate,married,1
+39,76701,674,351296,84,employed,graduate,married,0
+33,51518,725,231356,36,self-employed,not graduate,married,0
+46,45958,526,37271,120,employed,graduate,single,0
+22,51300,633,176649,84,self-employed,graduate,single,1
+38,24221,701,28783,24,employed,graduate,single,1
+29,59640,763,86416,60,employed,not graduate,married,1
+33,27386,694,120195,84,employed,not graduate,married,0
+41,46961,789,212656,120,employed,not graduate,married,1
+26,58579,745,51087,180,employed,graduate,married,1
+39,92690,643,410862,60,self-employed,not graduate,single,1
+35,35961,669,135868,180,employed,not graduate,married,0
+31,111948,710,446750,60,employed,graduate,single,1
+33,86979,646,353410,12,employed,graduate,single,0
+36,43708,794,121619,84,employed,not graduate,married,1
+30,31120,596,148164,36,employed,graduate,married,0
+38,26320,703,36890,24,employed,not graduate,married,1
+35,62061,735,172054,36,employed,graduate,married,0
+31,37472,656,72451,180,employed,graduate,married,0
+53,98684,639,414565,240,self-employed,graduate,single,0
+42,38570,674,33638,360,unemployed,not graduate,married,0
+34,34532,740,84657,60,employed,not graduate,single,1
+39,60889,642,242377,60,self-employed,graduate,single,0
+27,38444,599,73256,180,self-employed,graduate,single,0
+33,54408,766,86081,60,employed,graduate,single,1
+34,88698,709,149143,60,self-employed,graduate,married,1
+25,57446,755,213191,36,self-employed,not graduate,married,1
+41,57554,736,103051,84,unemployed,graduate,married,1
+32,60028,843,138789,120,unemployed,graduate,single,1
+34,23235,763,68671,60,employed,graduate,single,0
+32,65901,625,311937,12,employed,not graduate,married,1
+65,58686,715,239119,120,employed,graduate,married,0
+31,84664,638,112922,84,employed,not graduate,married,0
+22,73343,645,328127,36,employed,graduate,married,0
+22,48973,574,210655,60,unemployed,graduate,single,0
+45,90780,658,349821,360,employed,not graduate,married,0
+51,46802,720,132266,84,employed,graduate,married,1
+31,61302,675,49910,84,self-employed,not graduate,married,1
+50,46370,597,171651,84,employed,graduate,married,0
+45,68246,565,193309,360,employed,not graduate,married,0
+36,44880,838,85002,60,unemployed,not graduate,single,1
+35,123472,704,67257,36,employed,not graduate,married,1
+39,148550,618,228725,60,employed,graduate,single,0
+46,83865,714,270515,180,employed,not graduate,married,0
+41,117084,844,117713,24,unemployed,not graduate,married,1
+31,25094,726,86558,36,employed,graduate,married,1
+36,26617,470,111485,36,employed,graduate,married,0
+57,46130,850,89114,84,employed,not graduate,married,1
+40,55304,541,48055,84,employed,graduate,married,1
+46,49064,664,55375,60,unemployed,not graduate,single,0
+43,23835,594,50305,36,employed,not graduate,single,0
+40,96355,624,400880,120,unemployed,graduate,single,0
+39,159069,701,533557,12,employed,graduate,married,0
+46,102795,524,452862,120,employed,graduate,single,0
+45,93224,673,463782,36,unemployed,graduate,single,0
+40,60661,766,85625,240,employed,not graduate,married,0
+31,35543,616,128903,60,employed,graduate,married,0
+41,56177,575,146022,84,unemployed,graduate,married,0
+37,155250,669,422381,24,employed,not graduate,single,0
+34,45433,654,89281,36,employed,graduate,married,1
+64,43153,635,88088,120,unemployed,not graduate,married,1
+22,94244,590,333931,84,employed,graduate,single,1
+47,97425,718,320880,120,employed,graduate,married,1
+29,35456,724,68545,84,employed,graduate,single,0
+39,47536,600,49133,84,employed,not graduate,single,0
+63,42152,610,130759,180,employed,not graduate,single,0
+28,56097,690,214699,60,self-employed,not graduate,single,0
+30,94074,607,283520,180,employed,not graduate,married,0
+37,36242,693,18716,60,self-employed,not graduate,single,0
+29,93417,790,165387,60,employed,not graduate,single,1
+46,57001,675,228209,120,employed,graduate,single,0
+32,173354,588,600000,12,employed,not graduate,married,0
+44,63539,709,34746,36,self-employed,graduate,married,1
+24,51613,666,135036,24,employed,not graduate,married,1
+22,72211,668,178211,84,employed,graduate,married,1
+35,45771,715,157235,84,unemployed,graduate,single,1
+22,22078,731,23455,12,employed,not graduate,single,1
+53,48037,682,158347,36,employed,graduate,single,0
+22,47660,675,226915,60,unemployed,graduate,single,0
+27,24436,834,53096,36,employed,not graduate,married,0
+42,52233,770,105411,24,employed,graduate,married,1
+32,19272,742,12087,36,employed,graduate,married,0
+22,45531,689,34525,180,employed,graduate,married,0
+58,61193,604,287122,120,employed,graduate,married,0
+27,56868,764,278070,36,self-employed,graduate,married,0
+36,44111,690,23175,36,employed,not graduate,married,0
+35,51908,636,236340,24,self-employed,not graduate,single,0
+45,36606,661,46958,60,unemployed,not graduate,married,0
+42,54470,607,164832,60,self-employed,not graduate,married,0
+29,55772,759,198081,240,self-employed,graduate,married,1
+34,34540,731,73078,120,self-employed,not graduate,single,1
+35,61935,693,178400,60,unemployed,graduate,single,0
+45,61742,676,205226,24,employed,graduate,married,1
+26,49856,628,68435,120,employed,not graduate,married,0
+58,181774,520,600000,240,employed,not graduate,single,0
+30,50495,574,71575,24,employed,graduate,single,0
+37,47116,624,25749,180,employed,not graduate,single,0
+26,43861,613,208308,36,self-employed,graduate,married,0
+25,33340,701,81052,120,employed,graduate,single,0
+29,76339,740,175105,36,unemployed,graduate,single,0
+28,38440,670,66905,84,employed,graduate,married,1
+33,40783,785,25132,36,employed,graduate,single,1
+28,41393,621,69977,84,employed,graduate,married,0
+44,33107,669,75147,84,employed,graduate,single,1
+30,22571,676,64135,84,employed,graduate,married,1
+29,42981,761,110005,120,employed,not graduate,married,1
+34,83840,687,373562,24,employed,graduate,single,0
+47,59783,690,275060,120,employed,not graduate,single,0
+40,118218,555,227829,36,employed,graduate,married,1
+37,78863,612,379961,120,employed,graduate,single,0
+23,70402,762,309219,24,employed,not graduate,married,0
+26,138874,524,600000,60,employed,graduate,married,0
+25,51607,780,189835,60,employed,graduate,single,0
+51,55912,717,77841,360,employed,graduate,married,0
+43,53866,623,74255,84,employed,graduate,married,0
+29,117230,617,537960,24,self-employed,graduate,single,0
+32,54244,822,150890,120,unemployed,graduate,married,1
+29,39177,785,176574,36,unemployed,graduate,married,1
+29,72681,671,272006,36,employed,graduate,married,0
+42,36021,690,52457,60,employed,graduate,single,0
+35,70737,631,157843,120,employed,graduate,married,1
+58,66630,690,323502,240,self-employed,not graduate,married,0
+50,49281,629,28983,240,self-employed,graduate,single,0
+51,71890,674,267116,36,self-employed,graduate,married,1
+44,25747,815,126276,24,unemployed,graduate,married,0
+33,58775,672,56933,180,employed,graduate,single,1
+43,42985,601,74104,36,self-employed,graduate,single,0
+34,226643,577,600000,84,self-employed,graduate,married,0
+54,58566,689,251654,360,employed,graduate,single,0
+42,40207,622,111747,36,unemployed,not graduate,single,0
+40,27196,698,20891,60,employed,not graduate,married,0
+39,104057,558,111583,180,unemployed,graduate,single,0
+55,45477,731,99673,84,self-employed,graduate,single,0
+23,36472,600,71172,240,employed,graduate,single,0
+56,64096,683,95410,84,self-employed,not graduate,single,0
+36,74971,654,320919,60,employed,not graduate,single,0
+23,74382,808,46188,180,self-employed,graduate,single,1
+30,54714,692,231552,120,self-employed,graduate,single,0
+22,58664,825,272644,240,self-employed,graduate,single,1
+44,60840,722,202931,60,unemployed,not graduate,single,0
+27,64099,786,212429,84,employed,not graduate,single,1
+39,66999,664,78427,60,employed,graduate,single,1
+49,93641,705,286300,36,employed,graduate,married,1
+31,55726,771,121944,360,employed,graduate,married,0
+35,36011,747,55122,360,employed,not graduate,single,1
+24,50405,719,157514,84,employed,not graduate,married,0
+34,78975,655,39910,360,employed,graduate,single,1
+63,22175,668,38670,60,employed,graduate,single,0
+45,22239,765,76773,180,unemployed,graduate,single,0
+35,85745,780,218451,84,employed,graduate,married,0
+31,115851,635,133852,120,unemployed,not graduate,single,0
+37,28778,624,14559,120,employed,graduate,married,0
+39,56967,612,97811,84,employed,not graduate,married,1
+33,44365,742,131798,180,employed,graduate,married,1
+43,47552,610,138160,60,employed,graduate,married,1
+28,63118,741,68787,180,employed,graduate,married,0
+28,28383,720,92575,36,employed,graduate,single,0
+41,31144,639,155569,36,employed,graduate,single,1
+26,46600,797,145946,120,employed,not graduate,married,0
+45,50378,570,144805,120,employed,graduate,married,0
+37,30854,804,101875,240,employed,graduate,married,1
+22,80404,703,358482,36,self-employed,graduate,single,0
+39,43968,524,209155,24,employed,graduate,single,0
+22,43874,799,30038,84,unemployed,not graduate,married,0
+44,62400,752,88762,180,self-employed,not graduate,married,1
+35,50794,647,51857,360,unemployed,graduate,married,0
+56,82350,607,327390,180,self-employed,not graduate,single,0
+48,33971,562,23950,60,employed,not graduate,married,0
+27,26938,850,122887,180,employed,not graduate,married,1
+22,46402,610,27493,36,employed,graduate,married,1
+30,55832,585,179302,240,self-employed,graduate,married,0
+25,29132,700,50692,84,employed,graduate,married,0
+56,27068,557,70851,60,employed,not graduate,married,1
+37,59346,606,147681,84,unemployed,not graduate,single,0
+47,37090,754,143539,120,employed,graduate,married,1
+35,26206,714,71670,36,employed,graduate,married,1
+36,87787,651,210293,24,self-employed,not graduate,single,0
+37,39501,681,149560,120,employed,not graduate,married,0
+49,96269,646,449203,360,employed,graduate,single,0
+41,54953,675,223804,84,self-employed,not graduate,single,0
+27,62779,622,239516,24,employed,graduate,married,0
+54,48739,636,131339,84,employed,graduate,single,0
+35,15000,634,68264,24,employed,graduate,single,0
+33,30687,625,82499,60,self-employed,not graduate,single,0
+22,50875,758,238414,12,employed,not graduate,married,1
+44,65014,737,267412,60,unemployed,graduate,married,0
+39,22140,610,26040,60,unemployed,graduate,married,0
+38,52743,590,37524,24,employed,graduate,single,1
+33,30911,668,118508,60,employed,graduate,single,0
+32,60919,841,218472,84,employed,graduate,married,1
+34,53653,602,172193,36,self-employed,graduate,married,1
+42,78570,667,384449,24,employed,graduate,married,0
+44,92356,686,272848,84,employed,graduate,married,1
+35,68151,671,140769,120,employed,graduate,single,0
+47,83299,645,253424,180,unemployed,not graduate,married,0
+37,45470,766,28548,60,employed,graduate,single,1
+32,222250,714,600000,120,unemployed,graduate,single,0
+39,29454,743,134337,180,employed,not graduate,single,1
+24,41611,724,21616,120,unemployed,graduate,single,0
+40,85023,747,365927,84,employed,graduate,married,0
+22,78933,798,324310,24,employed,graduate,single,1
+27,69126,779,67568,36,unemployed,graduate,single,1
+22,75937,850,327344,60,unemployed,graduate,married,1
+36,19114,771,75231,60,employed,graduate,married,1
+54,119928,629,324969,360,employed,graduate,married,0
+36,48925,743,78449,36,employed,graduate,married,1
+44,101007,733,181454,84,employed,graduate,married,1
+61,19599,824,63799,360,employed,graduate,married,1
+42,61591,607,99060,84,unemployed,graduate,single,0
+30,40873,721,80278,36,employed,graduate,married,0
+31,72118,628,338144,360,self-employed,not graduate,married,0
+38,63483,718,240091,60,employed,graduate,married,1
+31,65057,663,248018,12,employed,graduate,married,0
+32,31905,715,153198,60,self-employed,graduate,single,0
+47,52654,574,27699,36,employed,graduate,married,0
+48,49509,739,79223,180,self-employed,not graduate,married,0
+22,69400,695,240185,36,employed,graduate,married,1
+29,88844,691,219642,180,unemployed,graduate,married,0
+33,58409,826,58854,12,self-employed,not graduate,single,0
+43,28621,651,114929,240,unemployed,not graduate,single,0
+49,57170,705,40695,12,employed,not graduate,married,1
+65,199893,687,589150,240,employed,graduate,single,1
+33,123377,694,373966,24,employed,graduate,married,0
+33,15000,846,50427,180,employed,graduate,single,1
+43,55919,684,107382,180,employed,graduate,single,1
+31,86340,637,52339,84,employed,graduate,married,0
+36,49455,820,222568,12,employed,not graduate,single,0
+33,43042,656,201497,84,employed,graduate,single,0
+22,47406,559,126524,84,employed,graduate,married,0
+39,71402,624,42332,84,employed,graduate,single,0
+36,30508,586,94999,84,employed,graduate,single,0
+50,98159,545,188630,360,self-employed,graduate,married,0
+38,52680,652,69600,360,employed,not graduate,single,0
+25,33944,674,42779,84,employed,graduate,single,0
+35,95051,768,124198,24,employed,graduate,married,0
+22,25020,727,49759,24,self-employed,graduate,married,0
+25,41043,723,72350,120,employed,graduate,single,1
+44,40707,613,173571,360,employed,graduate,single,0
+35,158256,746,431867,60,unemployed,not graduate,married,0
+47,38464,784,93252,24,employed,graduate,married,1
+22,18444,709,21325,60,unemployed,graduate,married,1
+35,40501,711,179885,60,self-employed,not graduate,single,0
+33,68034,585,50800,360,employed,graduate,single,1
+47,80181,759,126516,120,employed,not graduate,married,0
+44,169104,813,557472,24,self-employed,graduate,single,0
+44,109474,704,400719,60,unemployed,graduate,single,0
+53,59513,635,244313,12,employed,not graduate,married,0
+34,34692,667,81398,120,employed,graduate,married,1
+51,122028,648,251417,120,employed,graduate,single,1
+27,45058,652,81036,24,employed,graduate,married,0
+27,38984,728,119151,60,self-employed,not graduate,married,1
+45,43978,700,90984,240,employed,graduate,single,0
+22,28965,755,57247,180,self-employed,graduate,single,1
+43,42937,707,24732,84,unemployed,not graduate,married,0
+39,48215,615,229861,60,self-employed,graduate,single,1
+48,78067,642,60320,360,self-employed,graduate,single,0
+37,44620,637,76698,120,self-employed,graduate,married,1
+38,28746,666,133565,360,self-employed,graduate,married,0
+43,24297,814,92548,24,unemployed,graduate,single,1
+31,60161,826,186597,36,employed,graduate,single,1
+30,56179,742,195146,12,employed,graduate,married,1
+42,41062,688,38465,180,employed,graduate,single,0
+37,42884,577,177493,120,unemployed,graduate,single,0
+33,65791,696,106941,36,self-employed,not graduate,single,0
+37,108583,620,521520,360,employed,graduate,single,0
+53,36677,802,56526,360,employed,not graduate,married,0
+33,56638,559,187706,36,employed,not graduate,married,1
+33,87477,708,258403,84,self-employed,graduate,married,0
+22,36751,614,42041,120,employed,not graduate,single,0
+37,53754,679,114666,12,employed,not graduate,single,1
+44,53156,729,213464,120,unemployed,graduate,single,1
+46,28123,756,40965,36,self-employed,not graduate,married,0
+39,58938,675,284838,240,employed,graduate,single,1
+47,55037,737,100699,180,employed,not graduate,married,1
+45,71506,630,237417,240,unemployed,graduate,married,0
+49,29928,698,98310,120,self-employed,graduate,married,1
+47,54447,755,142569,36,self-employed,graduate,single,0
+53,108105,704,372867,60,employed,not graduate,married,0
+36,153085,640,588779,120,employed,graduate,single,0
+24,102751,659,337589,60,employed,graduate,single,0
+44,30075,756,90825,120,self-employed,graduate,single,1
+45,67882,598,219246,60,employed,graduate,married,0
+53,42549,609,98237,36,employed,not graduate,single,0
+50,62439,725,51133,84,self-employed,not graduate,single,1
+57,36823,647,44874,120,unemployed,graduate,married,0
+44,23000,571,74293,84,self-employed,graduate,single,0
+40,45603,781,213070,84,employed,graduate,single,1
+24,77753,597,47882,60,employed,graduate,married,1
+41,62567,665,184457,120,employed,not graduate,married,1
+32,66268,633,108300,84,employed,not graduate,married,0
+40,60365,657,182774,84,employed,graduate,married,0
+38,66321,613,256891,60,employed,graduate,single,0
+42,70597,733,268942,84,employed,graduate,married,0
+37,47224,688,177656,24,unemployed,graduate,married,1
+47,56468,753,226163,120,unemployed,graduate,married,0
+22,129524,634,107083,36,employed,not graduate,married,0
+39,58163,839,162455,180,employed,graduate,married,0
+50,55341,537,92862,180,employed,not graduate,single,0
+56,57036,561,264973,84,employed,graduate,married,0
+45,48583,811,195447,180,employed,graduate,married,1
+54,43578,715,42878,120,employed,graduate,single,0
+39,60134,705,95890,24,self-employed,graduate,single,1
+38,42072,712,107220,120,employed,graduate,married,1
+43,50374,722,243462,360,unemployed,graduate,married,1
+37,36488,702,36251,12,employed,not graduate,married,1
+30,57182,607,174741,36,employed,graduate,married,0
+32,72554,741,147704,84,employed,not graduate,married,1
+26,48729,729,166094,60,employed,not graduate,single,0
+43,19847,787,67860,84,employed,graduate,single,1
+38,72779,812,115184,84,unemployed,graduate,married,0
+34,57531,704,232203,120,employed,graduate,single,0
+32,32971,587,30026,24,employed,graduate,married,0
+43,79748,812,333476,60,employed,not graduate,married,1
+45,26924,603,39143,180,employed,not graduate,married,0
+26,91372,705,288105,60,employed,graduate,married,1
+25,52644,660,108598,84,employed,graduate,single,0
+47,17423,647,56520,12,self-employed,not graduate,married,0
+24,59228,737,100887,36,employed,not graduate,single,1
+43,44218,698,135321,60,employed,graduate,married,0
+54,41010,718,22017,60,self-employed,not graduate,single,0
+54,37464,618,81860,120,unemployed,graduate,single,0
+45,50837,666,214468,84,employed,graduate,married,1
+45,42506,622,109815,180,employed,graduate,married,1
+60,21410,665,58806,180,employed,graduate,single,0
+22,102337,671,337414,36,employed,not graduate,married,0
+33,47945,818,117654,12,employed,graduate,married,1
+46,37572,660,165386,180,self-employed,graduate,single,0
+34,30815,520,71335,60,employed,graduate,married,0
+50,79647,784,377645,60,self-employed,graduate,married,0
+37,28304,713,125845,36,employed,graduate,married,1
+39,57930,670,138736,120,unemployed,graduate,married,1
+35,40464,647,86839,36,self-employed,not graduate,married,1
+32,41659,608,147673,36,employed,graduate,married,0
+32,31201,825,121648,84,employed,not graduate,married,0
+40,39729,683,53092,120,employed,graduate,married,0
+30,54415,549,86231,36,unemployed,not graduate,married,1
+47,60940,704,70576,120,employed,not graduate,single,0
+44,36578,770,143499,60,employed,graduate,single,1
+48,51768,691,192308,60,employed,graduate,married,0
+26,84476,612,114105,60,self-employed,not graduate,married,0
+22,23592,605,68792,24,employed,graduate,single,0
+37,54006,611,212733,60,employed,graduate,married,0
+65,33678,794,160362,180,unemployed,graduate,married,1
+50,32005,674,41713,24,employed,graduate,single,0
+32,61728,554,115399,360,self-employed,graduate,married,0
+42,41248,708,85281,24,employed,not graduate,single,1
+45,29483,690,97659,60,employed,graduate,single,1
+24,105044,646,117006,84,unemployed,not graduate,single,0
+51,85823,603,117614,180,self-employed,not graduate,married,0
+36,20616,600,82710,24,self-employed,graduate,married,1
+37,25920,761,76185,24,employed,graduate,married,0
+38,72891,698,89053,84,employed,graduate,single,0
+49,46984,715,105617,36,employed,graduate,single,0
+30,114724,698,126795,84,employed,graduate,single,0
+22,73730,704,157200,180,employed,graduate,married,1
+41,62927,644,144788,24,employed,graduate,single,0
+22,32502,664,32648,180,employed,not graduate,married,1
+34,69266,767,53282,12,employed,graduate,single,1
+49,28627,786,127882,180,employed,graduate,married,1
+43,104049,588,467639,360,employed,graduate,married,0
+48,66907,664,34229,120,unemployed,graduate,married,0
+44,35867,742,121424,360,self-employed,not graduate,single,0
+62,81010,821,74655,180,employed,graduate,married,1
+32,166169,813,600000,12,self-employed,graduate,married,1
+41,48590,620,216615,12,self-employed,graduate,married,0
+33,71339,775,233618,12,employed,graduate,married,1
+47,43655,684,142280,60,employed,graduate,single,0
+37,56538,758,122781,84,employed,graduate,married,1
+55,25498,739,41373,60,employed,not graduate,married,1
+32,54162,585,148767,120,self-employed,not graduate,single,0
+52,55369,721,61001,60,unemployed,graduate,married,0
+43,133185,755,469478,12,employed,not graduate,married,1
+37,22081,678,57750,36,self-employed,graduate,married,0
+43,47077,661,61162,360,employed,not graduate,married,0
+40,103162,562,324693,60,employed,graduate,married,1
+41,48007,731,195819,60,self-employed,graduate,married,1
+35,49728,695,156623,36,employed,graduate,married,0
+30,35716,610,102986,360,employed,graduate,single,0
+34,33985,655,146636,36,employed,not graduate,single,0
+22,21743,691,11923,84,unemployed,graduate,single,0
+46,39552,638,129547,12,employed,graduate,married,1
+25,33034,680,77418,24,employed,graduate,married,0
+35,57470,548,78794,120,employed,not graduate,single,1
+44,36540,781,179341,84,employed,not graduate,single,0
+46,42625,681,98769,120,employed,graduate,married,0
+22,43213,597,86801,36,self-employed,graduate,married,0
+37,52887,495,66666,360,self-employed,graduate,married,1
+42,41595,757,207556,84,unemployed,not graduate,married,0
+38,31860,721,138662,360,self-employed,not graduate,married,0
+51,56550,695,46081,36,employed,graduate,married,1
+29,92387,744,281400,60,employed,not graduate,single,1
+22,57770,744,67204,60,employed,graduate,single,1
+46,39938,694,148609,120,employed,not graduate,single,1
+32,50941,660,136439,120,unemployed,graduate,married,0
+22,19432,648,19368,60,self-employed,graduate,single,1
+36,50528,711,151921,12,unemployed,graduate,single,0
+50,44347,784,203909,36,employed,graduate,married,1
+25,33971,672,69143,24,employed,not graduate,single,1
+61,37195,790,27101,180,employed,graduate,single,1
+29,44129,707,209764,36,employed,not graduate,single,0
+38,88985,708,101273,24,employed,not graduate,married,0
+25,93529,850,246704,60,employed,not graduate,single,1
+38,34061,803,100515,24,employed,not graduate,married,0
+36,41812,805,65514,360,unemployed,graduate,married,0
+23,42349,620,54985,60,employed,graduate,married,1
+65,81208,844,81949,240,employed,graduate,married,1
+33,58264,673,47473,120,self-employed,graduate,married,1
+33,56749,662,158135,84,employed,not graduate,married,0
+47,70836,518,303822,60,unemployed,graduate,single,0
+56,40206,704,43037,120,self-employed,graduate,married,0
+49,107145,598,391377,120,employed,graduate,single,0
+25,54129,710,127570,12,self-employed,graduate,married,1
+40,35314,592,23254,240,self-employed,not graduate,single,0
+22,48299,814,140640,60,self-employed,graduate,single,1
+47,100304,721,163900,60,self-employed,not graduate,single,0
+22,43801,850,141198,60,self-employed,graduate,single,0
+29,87097,603,180460,120,employed,not graduate,single,0
+37,39629,796,138663,60,employed,graduate,married,1
+42,36944,544,171171,60,self-employed,graduate,married,0
+35,75342,695,120581,24,unemployed,graduate,married,0
+53,34996,632,165505,60,employed,graduate,married,1
+45,81737,646,116016,24,self-employed,not graduate,married,0
+44,64589,641,52842,180,employed,graduate,married,0
+25,35003,611,47854,60,self-employed,graduate,single,1
+54,52275,585,217836,360,unemployed,not graduate,single,0
+29,41176,646,146133,120,employed,graduate,single,1
+55,64504,688,314054,120,employed,graduate,single,1
+58,139232,767,514354,240,employed,not graduate,married,1
+43,45010,702,106081,36,employed,graduate,married,1
+48,70748,767,319493,84,employed,not graduate,single,0
+22,54842,569,263876,12,employed,graduate,single,0
+36,54831,647,222748,24,employed,not graduate,married,1
+49,49881,733,149886,60,employed,not graduate,married,0
+47,35287,705,148768,120,employed,not graduate,married,0
+25,64059,615,83641,180,self-employed,graduate,married,0
+35,46893,750,213437,36,self-employed,not graduate,married,1
+22,34461,640,172236,120,self-employed,graduate,married,0
+42,89956,621,314228,36,self-employed,not graduate,single,0
+22,56925,716,78641,12,self-employed,graduate,single,1
+49,48336,680,55584,24,employed,graduate,married,1
+49,105876,640,510043,84,self-employed,not graduate,single,0
+33,21632,638,95636,60,employed,graduate,single,0
+43,102376,599,396098,36,employed,graduate,married,0
+35,34888,650,166451,12,employed,not graduate,single,0
+40,60220,762,166527,84,unemployed,graduate,married,1
+26,40375,698,181479,180,self-employed,graduate,single,0
+44,34149,751,42095,24,employed,graduate,married,1
+22,104500,718,138216,120,employed,graduate,single,0
+22,137050,634,384499,84,employed,graduate,single,0
+36,48503,556,96826,60,self-employed,graduate,married,0
+35,64070,610,156736,12,self-employed,graduate,married,1
+40,55742,629,228089,240,employed,graduate,married,1
+31,128701,623,95281,60,employed,graduate,single,0
+56,18834,753,70510,60,employed,graduate,single,1
+39,65418,752,58682,180,employed,graduate,married,1
+40,37663,845,162468,180,unemployed,graduate,single,1
+39,16680,622,23494,120,self-employed,graduate,married,0
+48,45239,799,172235,180,employed,not graduate,married,0
+43,136492,799,431786,24,employed,graduate,married,1
+42,39025,662,87232,120,employed,graduate,married,1
+45,80449,715,137078,60,employed,graduate,married,1
+22,98650,773,74832,180,employed,graduate,married,0
+22,53833,675,112522,60,employed,not graduate,married,0
+37,57539,669,80691,24,unemployed,not graduate,single,0
+36,22967,632,25530,60,employed,not graduate,married,0
+43,37870,502,144786,120,employed,graduate,single,0
+38,85263,685,124169,84,employed,graduate,single,1
+43,55845,626,84002,120,employed,graduate,single,0
+25,65099,599,132292,12,self-employed,graduate,married,0
+37,57906,711,149509,36,employed,graduate,single,0
+24,162105,571,455791,84,self-employed,graduate,married,0
+41,43684,740,152477,60,self-employed,graduate,married,0
+22,120898,716,380629,120,employed,not graduate,married,1
+41,57916,649,154495,360,self-employed,graduate,married,0
+23,126386,675,287241,120,unemployed,graduate,single,1
+34,29363,590,49800,60,employed,not graduate,single,0
+46,59416,736,219526,84,employed,not graduate,single,1
+40,44496,694,85821,240,unemployed,graduate,married,1
+22,58089,699,251125,120,unemployed,graduate,single,0
+31,99826,717,313227,180,employed,graduate,single,1
+22,65473,631,219514,60,employed,graduate,married,0
+22,99726,566,278191,120,employed,graduate,married,0
+39,38750,751,181291,24,self-employed,graduate,single,0
+43,35903,731,86065,120,employed,graduate,married,1

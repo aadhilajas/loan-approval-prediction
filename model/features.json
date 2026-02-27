@@ -1,0 +1,10 @@
+[
+  "age",
+  "income",
+  "credit_score",
+  "loan_amount",
+  "loan_term",
+  "employment_status",
+  "education",
+  "marital_status"
+]
